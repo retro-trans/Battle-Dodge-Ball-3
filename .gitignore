@@ -1,0 +1,24 @@
+# Game image and extracted data (copyrighted, contains Japanese script)
+*.iso
+work/source/
+work/output/
+work/emulator/
+work/cache/
+
+# Translation working files; commit only the *.en.json copies written by tools/strip_jp.py
+work/translation/**/*.txt
+work/translation/**/*.json
+!work/translation/**/*.en.json
+
+# Binaries and builds
+*.xdelta
+*.exe
+*.zip
+*.log
+incoming/
+.claude/
+__pycache__/
+work/playtests/
+
+# Local listing of the disc
+work/filelist.txt

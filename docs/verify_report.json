@@ -1,0 +1,85 @@
+{
+ "checks": {
+  "same size and file list": {
+   "ok": true,
+   "info": ""
+  },
+  "files grow only into blank space": {
+   "ok": true,
+   "info": ""
+  },
+  "image outside the replaced files identical": {
+   "ok": true,
+   "info": "38895808 bytes may differ"
+  },
+  "no overlapping files": {
+   "ok": true,
+   "info": ""
+  },
+  "filler file ends where it did": {
+   "ok": true,
+   "info": ""
+  },
+  "archive table": {
+   "ok": true,
+   "info": "219 members, 36907172 bytes"
+  },
+  "program changed only at the patch places": {
+   "ok": true,
+   "info": "5807 bytes changed, 129 strings"
+  },
+  "program strings": {
+   "ok": true,
+   "info": ""
+  },
+  "program strings: format marks": {
+   "ok": true,
+   "info": ""
+  },
+  "no Japanese in the program": {
+   "ok": true,
+   "info": ""
+  },
+  "font and width table": {
+   "ok": true,
+   "info": ""
+  },
+  "text records as translated": {
+   "ok": true,
+   "info": "{'records of developer tests (kept)': 108, 'records': 369, 'records with text': 368} []"
+  },
+  "control codes kept": {
+   "ok": true,
+   "info": "[]"
+  },
+  "glyphs": {
+   "ok": true,
+   "info": "outside the font [], Japanese []"
+  },
+  "line widths": {
+   "ok": true,
+   "info": "[]"
+  },
+  "changed picture members": {
+   "ok": true,
+   "info": "36: 51 100 101 11c 122 200 201 202 203 205 206 207 208 209 20b 20c 20d 20e 20f 211 216 217 218 219 21a 2a1 681 68c 68d 68e 68f 690 691 692 693 695"
+  },
+  "picture members with a new size": {
+   "ok": true,
+   "info": "101(+256) 201(+69376) 202(+2688) 203(+3328) 205(+2816) 206(+10240) 208(+69632) 209(+75776) 20b(+128) 20c(+73344) 20d(+10368) 20f(+128) 211(+67584) 216(+68992) 217(+69376) 218(+3072) 691(+16768) 692(+16768) 695(+65920)"
+  },
+  "no Japanese in the label table": {
+   "ok": true,
+   "info": "512 labels"
+  },
+  "PNG files: size and mode": {
+   "ok": true,
+   "info": ""
+  },
+  "title": {
+   "ok": true,
+   "info": ""
+  }
+ },
+ "failed": []
+}

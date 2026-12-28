@@ -1,0 +1,258 @@
+{
+ "terms": [
+  {
+   "ja": "バトルドッジボール3",
+   "en": "Battle Dodge Ball 3",
+   "category": "title",
+   "note": "name on the logo and in English listings",
+   "source": "https://gamesdb.launchbox-app.com/games/details/103503-battle-dodgeball-3"
+  },
+  {
+   "ja": "バトルドッジボール",
+   "en": "Battle Dodgeball",
+   "category": "story",
+   "note": "the sport inside the story, two words",
+   "source": ""
+  },
+  {
+   "ja": "闘球王",
+   "en": "Dodgeball King",
+   "category": "story",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "闘球士",
+   "en": "dodgeballer",
+   "category": "story",
+   "note": "lower case",
+   "source": ""
+  },
+  {
+   "ja": "闇の闘球士",
+   "en": "dark dodgeballer",
+   "category": "story",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "闘球王決定戦",
+   "en": "Dodgeball King Tournament",
+   "category": "story",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "闘球四天王",
+   "en": "Four Kings of Dodgeball",
+   "category": "story",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "神器",
+   "en": "Sacred Treasures",
+   "category": "story",
+   "note": "three of them",
+   "source": ""
+  },
+  {
+   "ja": "炎のボール",
+   "en": "Ball of Flame",
+   "category": "story",
+   "note": "one of the Sacred Treasures",
+   "source": ""
+  },
+  {
+   "ja": "力のプロテクター",
+   "en": "Protector of Power",
+   "category": "story",
+   "note": "one of the Sacred Treasures",
+   "source": ""
+  },
+  {
+   "ja": "光のペンダント",
+   "en": "Pendant of Light",
+   "category": "story",
+   "note": "one of the Sacred Treasures",
+   "source": ""
+  },
+  {
+   "ja": "真・闘球王伝説",
+   "en": "True Dodgeball King Legend",
+   "category": "mode",
+   "note": "romanised in English articles as Shin Toukyuuou Densetsu",
+   "source": ""
+  },
+  {
+   "ja": "スーパーバトルリーグ",
+   "en": "Super Battle League",
+   "category": "mode",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "修行",
+   "en": "Training",
+   "category": "mode",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "惑星プロファグレスト",
+   "en": "Planet Profagrest",
+   "category": "place",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "惑星セネイルカンド",
+   "en": "Planet Seneilkand",
+   "category": "place",
+   "note": "wasteland planet",
+   "source": ""
+  },
+  {
+   "ja": "惑星インサルード",
+   "en": "Planet Insalud",
+   "category": "place",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "惑星テルプフォン",
+   "en": "Planet Telpfon",
+   "category": "place",
+   "note": "temple planet",
+   "source": ""
+  },
+  {
+   "ja": "惑星イスファブア",
+   "en": "Planet Isfabua",
+   "category": "place",
+   "note": "frozen planet, source of darkness",
+   "source": ""
+  },
+  {
+   "ja": "ＴＯＵＫＹＵドーム",
+   "en": "TOUKYU Dome",
+   "category": "place",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "決定",
+   "en": "OK",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "戻る",
+   "en": "Back",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "選択",
+   "en": "Select",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "詳細",
+   "en": "Details",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "しゃがみ",
+   "en": "Crouch",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "必殺ショット",
+   "en": "Special Shot",
+   "category": "ui",
+   "note": "spoken lines may say \"special move\"",
+   "source": ""
+  },
+  {
+   "ja": "周目",
+   "en": "Cycle N",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "チャンピオンまであと",
+   "en": "Wins to title:",
+   "category": "ui",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "シュート",
+   "en": "Shot",
+   "category": "stat",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "フットワーク",
+   "en": "Footwork",
+   "category": "stat",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "ディフェンス",
+   "en": "Defense",
+   "category": "stat",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "ジャンプ",
+   "en": "Jump",
+   "category": "stat",
+   "note": "",
+   "source": ""
+  },
+  {
+   "ja": "スタミナ",
+   "en": "Stamina",
+   "category": "stat",
+   "note": "",
+   "source": ""
+  }
+ ],
+ "teams": [
+  "Monster Crushers",
+  "Mobile Suit Killers",
+  "Gundam Heroes",
+  "Greatest Riders",
+  "Ultra Fighters",
+  "Shocker Eagles",
+  "Knight Dragons",
+  "C.E. Gundams",
+  "Gundam Nineties",
+  "Dark Gundams",
+  "Ultimate Futures",
+  "Ultra Glitters",
+  "Monster Breakers",
+  "Let's Go Riders",
+  "Dimension Riders",
+  "Rival Riders",
+  "Original Team",
+  "Fire Dragons",
+  "Birth & Diend",
+  "Octopus Yankees",
+  "Evil Flames"
+ ]
+}

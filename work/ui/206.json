@@ -1,0 +1,2183 @@
+{
+ "member": "206",
+ "screen": "character names, match and lists",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "90f222da01",
+   "english": "Freedom",
+   "object": 0,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     16,
+     56,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "a26c3882a6",
+   "english": "Justice",
+   "object": 1,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     32,
+     64,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "e8f572106b",
+   "english": "Destiny",
+   "object": 2,
+   "x": 12,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     48,
+     64,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "000352744a",
+   "english": "Strike Dagger",
+   "object": 3,
+   "x": 4,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     64,
+     80,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "d5e51b5208",
+   "english": "God",
+   "object": 4,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     88,
+     40,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "5084873e49",
+   "english": "Wing Zero",
+   "object": 5,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     104,
+     64,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "134e68b776",
+   "english": "Turn A",
+   "object": 6,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     120,
+     56,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "505fa158c6",
+   "english": "Kapool",
+   "object": 7,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     136,
+     40,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "894090a970",
+   "english": "Turn X",
+   "object": 8,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     168,
+     48,
+     184
+    ]
+   ]
+  },
+  {
+   "id": "c0f502b2f6",
+   "english": "Providence",
+   "object": 9,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     184,
+     72,
+     200
+    ]
+   ]
+  },
+  {
+   "id": "18dcb159c6",
+   "english": "Epyon",
+   "object": 10,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     200,
+     48,
+     216
+    ]
+   ]
+  },
+  {
+   "id": "a2ddfe70df",
+   "english": "Death Army",
+   "object": 11,
+   "x": 12,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     216,
+     64,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "53d7d20463",
+   "english": "F91",
+   "object": 12,
+   "x": 24,
+   "y": 0,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     240,
+     40,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "db7251db07",
+   "english": "Zeta",
+   "object": 13,
+   "x": 32,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     256,
+     24,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "fd2f339003",
+   "english": "Alex",
+   "object": 14,
+   "x": 16,
+   "y": 2,
+   "width": 40,
+   "height": 13,
+   "texture": [
+    [
+     16,
+     272,
+     56,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "be477dd1a2",
+   "english": "GM",
+   "object": 15,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     288,
+     32,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "10cde86ae8",
+   "english": "Knight Gundam",
+   "object": 16,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     320,
+     72,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "a5eff4a2d2",
+   "english": "Fencer Zeta",
+   "object": 17,
+   "x": 9,
+   "y": 0,
+   "width": 54,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     336,
+     72,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "a5a8d1dcf4",
+   "english": "Wizard Nu",
+   "object": 18,
+   "x": 2,
+   "y": 1,
+   "width": 68,
+   "height": 14,
+   "texture": [
+    [
+     16,
+     352,
+     88,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "22d6f5b860",
+   "english": "Warrior Jegan",
+   "object": 19,
+   "x": 6,
+   "y": 0,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     368,
+     80,
+     384
+    ]
+   ]
+  },
+  {
+   "id": "394b6989b9",
+   "english": "Beginna Ghina",
+   "object": 20,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     400,
+     64,
+     416
+    ]
+   ]
+  },
+  {
+   "id": "447b31f64e",
+   "english": "Zeong",
+   "object": 21,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     416,
+     48,
+     432
+    ]
+   ]
+  },
+  {
+   "id": "34f5d9ae61",
+   "english": "Sazabi",
+   "object": 22,
+   "x": 20,
+   "y": 0,
+   "width": 31,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     432,
+     48,
+     448
+    ]
+   ]
+  },
+  {
+   "id": "8c512a4a16",
+   "english": "Zaku II",
+   "object": 23,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     448,
+     40,
+     464
+    ]
+   ]
+  },
+  {
+   "id": "9218310ad2",
+   "english": "Zero",
+   "object": 24,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     16,
+     112,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "6de5ed9a97",
+   "english": "Leo",
+   "object": 25,
+   "x": 28,
+   "y": 2,
+   "width": 16,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     32,
+     112,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "40642ba48c",
+   "english": "Mebius",
+   "object": 26,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     48,
+     128,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "cdb507df6b",
+   "english": "Max",
+   "object": 27,
+   "x": 20,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     64,
+     128,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "5925f7a7fe",
+   "english": "Tiga",
+   "object": 28,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     88,
+     120,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "6a9dc122d0",
+   "english": "Gaia V2",
+   "object": 29,
+   "x": 9,
+   "y": 0,
+   "width": 54,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     104,
+     152,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "b1caf4e4f1",
+   "english": "Cosmos Luna",
+   "object": 30,
+   "x": 5,
+   "y": 1,
+   "width": 62,
+   "height": 14,
+   "texture": [
+    [
+     88,
+     120,
+     152,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "51ca869398",
+   "english": "Dyna Miracle",
+   "object": 31,
+   "x": 5,
+   "y": 0,
+   "width": 62,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     136,
+     160,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "62cac0e085",
+   "english": "Belial",
+   "object": 32,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     160,
+     128,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "d5adea5e3c",
+   "english": "Kyrieloid",
+   "object": 33,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     176,
+     144,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "dbc35d4fe2",
+   "english": "Gan-Q",
+   "object": 34,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     192,
+     120,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "8193cf2fae",
+   "english": "Darklops Zero",
+   "object": 35,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     208,
+     160,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "cab19fd9a4",
+   "english": "Great",
+   "object": 36,
+   "x": 20,
+   "y": 0,
+   "width": 31,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     240,
+     128,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "6b35b115e4",
+   "english": "Taro",
+   "object": 37,
+   "x": 24,
+   "y": 2,
+   "width": 24,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     256,
+     120,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "ffb6d1d750",
+   "english": "Seven",
+   "object": 38,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     272,
+     120,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "0335432144",
+   "english": "Ultraman",
+   "object": 39,
+   "x": 12,
+   "y": 2,
+   "width": 48,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     288,
+     144,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "aec1bcc57f",
+   "english": "Zetton",
+   "object": 40,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     320,
+     128,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "d485b38bdb",
+   "english": "Ace Killer",
+   "object": 41,
+   "x": 13,
+   "y": 2,
+   "width": 47,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     336,
+     144,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "e300d894b1",
+   "english": "Gomora",
+   "object": 42,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     352,
+     120,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "0054fc6941",
+   "english": "Baltan",
+   "object": 43,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     368,
+     128,
+     384
+    ]
+   ]
+  },
+  {
+   "id": "ceb3e9cd33",
+   "english": "OOO",
+   "object": 44,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     16,
+     192,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "209a476619",
+   "english": "Double",
+   "object": 45,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     32,
+     192,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "295f4eadf3",
+   "english": "Den-O",
+   "object": 46,
+   "x": 22,
+   "y": 1,
+   "width": 28,
+   "height": 14,
+   "texture": [
+    [
+     166,
+     48,
+     198,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "de5befe8c1",
+   "english": "Taka Candroid",
+   "object": 47,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     64,
+     232,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "755600b3f3",
+   "english": "Decade",
+   "object": 48,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     88,
+     208,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "163c9805a7",
+   "english": "Diend",
+   "object": 49,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     104,
+     208,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "a29d6b2a83",
+   "english": "Kuuga",
+   "object": 50,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     120,
+     192,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "1f210a855c",
+   "english": "Riotrooper",
+   "object": 51,
+   "x": 4,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     136,
+     232,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "dd369b04f5",
+   "english": "Birth",
+   "object": 52,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     160,
+     192,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "e360e8c9e5",
+   "english": "Accel",
+   "object": 53,
+   "x": 20,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     168,
+     176,
+     200,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "cec27e2066",
+   "english": "Zeronos",
+   "object": 54,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     192,
+     200,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "d587ad62d9",
+   "english": "Gorilla Candroid",
+   "object": 55,
+   "x": 0,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     208,
+     240,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "b0bbce3429",
+   "english": "Black RX",
+   "object": 56,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     240,
+     232,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "e73d5a2093",
+   "english": "Amazon",
+   "object": 57,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     256,
+     200,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "39f2e7c056",
+   "english": "V3",
+   "object": 58,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     272,
+     184,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "ffd6738b41",
+   "english": "Rider 1",
+   "object": 59,
+   "x": 25,
+   "y": 0,
+   "width": 22,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     288,
+     192,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "f11898139a",
+   "english": "Shadow Moon",
+   "object": 60,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     320,
+     224,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "b1991a9817",
+   "english": "Ikadevil",
+   "object": 61,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     336,
+     208,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "39bf89aa81",
+   "english": "Garagaranda",
+   "object": 62,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     352,
+     216,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "cd1b6416b7",
+   "english": "Combatman",
+   "object": 63,
+   "x": 14,
+   "y": 1,
+   "width": 44,
+   "height": 14,
+   "texture": [
+    [
+     168,
+     368,
+     216,
+     384
+    ]
+   ]
+  },
+  {
+   "id": "e2977a8fad",
+   "english": "Freedom",
+   "object": 64,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     16,
+     296,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "f2b7e2f93a",
+   "english": "Justice",
+   "object": 65,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     32,
+     304,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "8966b2e8ec",
+   "english": "Destiny",
+   "object": 66,
+   "x": 12,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     48,
+     304,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "22bb9d85ff",
+   "english": "Strike Dagger",
+   "object": 67,
+   "x": 4,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     64,
+     320,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "95c4a714ed",
+   "english": "God",
+   "object": 68,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     88,
+     280,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "66dc9ba267",
+   "english": "Wing Zero",
+   "object": 69,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     104,
+     304,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "9224e487ed",
+   "english": "Turn A",
+   "object": 70,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     120,
+     296,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "b69d3f44ca",
+   "english": "Kapool",
+   "object": 71,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     136,
+     280,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "e5b7ff189f",
+   "english": "Turn X",
+   "object": 72,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     168,
+     288,
+     184
+    ]
+   ]
+  },
+  {
+   "id": "ac9c794af5",
+   "english": "Providence",
+   "object": 73,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     184,
+     312,
+     200
+    ]
+   ]
+  },
+  {
+   "id": "05d970a51c",
+   "english": "Epyon",
+   "object": 74,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     200,
+     288,
+     216
+    ]
+   ]
+  },
+  {
+   "id": "174113b22c",
+   "english": "Death Army",
+   "object": 75,
+   "x": 12,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     216,
+     304,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "ea3b5c3696",
+   "english": "F91",
+   "object": 76,
+   "x": 24,
+   "y": 0,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     240,
+     280,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "bcd67d7d85",
+   "english": "Zeta",
+   "object": 77,
+   "x": 32,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     256,
+     264,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "8bb212564c",
+   "english": "Alex",
+   "object": 78,
+   "x": 16,
+   "y": 2,
+   "width": 40,
+   "height": 13,
+   "texture": [
+    [
+     256,
+     272,
+     296,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "b886117704",
+   "english": "GM",
+   "object": 79,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     288,
+     280,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "7c8bddc9a3",
+   "english": "Knight Gundam",
+   "object": 80,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     320,
+     312,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "889d61b027",
+   "english": "Fencer Zeta",
+   "object": 81,
+   "x": 9,
+   "y": 0,
+   "width": 54,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     336,
+     312,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "0ce9539d34",
+   "english": "Wizard Nu",
+   "object": 82,
+   "x": 2,
+   "y": 1,
+   "width": 68,
+   "height": 14,
+   "texture": [
+    [
+     256,
+     352,
+     328,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "dcd029f44b",
+   "english": "Warrior Jegan",
+   "object": 83,
+   "x": 6,
+   "y": 0,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     368,
+     320,
+     384
+    ]
+   ]
+  },
+  {
+   "id": "09f4d3f248",
+   "english": "Beginna Ghina",
+   "object": 84,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     400,
+     312,
+     416
+    ]
+   ]
+  },
+  {
+   "id": "0683417255",
+   "english": "Zeong",
+   "object": 85,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     416,
+     288,
+     432
+    ]
+   ]
+  },
+  {
+   "id": "a4aa992de6",
+   "english": "Sazabi",
+   "object": 86,
+   "x": 20,
+   "y": 0,
+   "width": 31,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     432,
+     288,
+     448
+    ]
+   ]
+  },
+  {
+   "id": "5d5751bc30",
+   "english": "Zaku II",
+   "object": 87,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     256,
+     448,
+     280,
+     464
+    ]
+   ]
+  },
+  {
+   "id": "f5e2457c54",
+   "english": "Zero",
+   "object": 88,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     16,
+     352,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "3d275c2cb1",
+   "english": "Leo",
+   "object": 89,
+   "x": 28,
+   "y": 2,
+   "width": 16,
+   "height": 13,
+   "texture": [
+    [
+     336,
+     32,
+     352,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "ac38e943b8",
+   "english": "Mebius",
+   "object": 90,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     48,
+     368,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "4dd36f53af",
+   "english": "Max",
+   "object": 91,
+   "x": 20,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     336,
+     64,
+     368,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "bd8ea3e239",
+   "english": "Tiga",
+   "object": 92,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     88,
+     360,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "f7386bd8c0",
+   "english": "Gaia V2",
+   "object": 93,
+   "x": 9,
+   "y": 0,
+   "width": 54,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     104,
+     392,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "6c7aa4c6c1",
+   "english": "Cosmos Luna",
+   "object": 94,
+   "x": 5,
+   "y": 1,
+   "width": 62,
+   "height": 14,
+   "texture": [
+    [
+     328,
+     120,
+     392,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "71e936df30",
+   "english": "Dyna Miracle",
+   "object": 95,
+   "x": 5,
+   "y": 0,
+   "width": 62,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     136,
+     400,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "a8b9090fbe",
+   "english": "Belial",
+   "object": 96,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     160,
+     368,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "ae9920bf3d",
+   "english": "Kyrieloid",
+   "object": 97,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     176,
+     384,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "024fea5424",
+   "english": "Gan-Q",
+   "object": 98,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     192,
+     360,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "9dcde4406b",
+   "english": "Darklops Zero",
+   "object": 99,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     208,
+     400,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "2c6650e3a5",
+   "english": "Great",
+   "object": 100,
+   "x": 20,
+   "y": 0,
+   "width": 31,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     240,
+     368,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "d57a7cf3b4",
+   "english": "Taro",
+   "object": 101,
+   "x": 24,
+   "y": 2,
+   "width": 24,
+   "height": 13,
+   "texture": [
+    [
+     336,
+     256,
+     360,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "b03af0d5ad",
+   "english": "Seven",
+   "object": 102,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     272,
+     360,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "7a6d23a4fa",
+   "english": "Ultraman",
+   "object": 103,
+   "x": 12,
+   "y": 2,
+   "width": 48,
+   "height": 13,
+   "texture": [
+    [
+     336,
+     288,
+     384,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "9448ca28af",
+   "english": "Zetton",
+   "object": 104,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     320,
+     368,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "1a56dc2f22",
+   "english": "Ace Killer",
+   "object": 105,
+   "x": 13,
+   "y": 2,
+   "width": 47,
+   "height": 13,
+   "texture": [
+    [
+     336,
+     336,
+     384,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "6c43c7c430",
+   "english": "Gomora",
+   "object": 106,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     352,
+     360,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "0e33da0d38",
+   "english": "Baltan",
+   "object": 107,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     336,
+     368,
+     368,
+     384
+    ]
+   ]
+  },
+  {
+   "id": "e7d38dba23",
+   "english": "OOO",
+   "object": 108,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     16,
+     432,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "e998bfe9e1",
+   "english": "Double",
+   "object": 109,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     32,
+     432,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "d08365f3a7",
+   "english": "Den-O",
+   "object": 110,
+   "x": 22,
+   "y": 1,
+   "width": 28,
+   "height": 14,
+   "texture": [
+    [
+     408,
+     48,
+     440,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "5d48cde2d5",
+   "english": "Taka Candroid",
+   "object": 111,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     64,
+     472,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "7aeef4e13c",
+   "english": "Decade",
+   "object": 112,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     88,
+     448,
+     104
+    ]
+   ]
+  },
+  {
+   "id": "885644fa2d",
+   "english": "Diend",
+   "object": 113,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     104,
+     448,
+     120
+    ]
+   ]
+  },
+  {
+   "id": "9b2bba1211",
+   "english": "Kuuga",
+   "object": 114,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     120,
+     432,
+     136
+    ]
+   ]
+  },
+  {
+   "id": "796c2ed3b0",
+   "english": "Riotrooper",
+   "object": 115,
+   "x": 4,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     136,
+     472,
+     152
+    ]
+   ]
+  },
+  {
+   "id": "3328e95954",
+   "english": "Birth",
+   "object": 116,
+   "x": 24,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     160,
+     432,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "924eaf177e",
+   "english": "Accel",
+   "object": 117,
+   "x": 20,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     408,
+     176,
+     440,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "ee7c14b595",
+   "english": "Zeronos",
+   "object": 118,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     192,
+     440,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "fa75c30567",
+   "english": "Gorilla Candroid",
+   "object": 119,
+   "x": 0,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     208,
+     480,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "03a68eaff4",
+   "english": "Black RX",
+   "object": 120,
+   "x": 4,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     240,
+     472,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "e72e08da5a",
+   "english": "Amazon",
+   "object": 121,
+   "x": 20,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     256,
+     440,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "5dc6cb3979",
+   "english": "V3",
+   "object": 122,
+   "x": 28,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     272,
+     432,
+     288
+    ]
+   ]
+  },
+  {
+   "id": "0232f53291",
+   "english": "Rider 1",
+   "object": 123,
+   "x": 25,
+   "y": 0,
+   "width": 22,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     288,
+     432,
+     304
+    ]
+   ]
+  },
+  {
+   "id": "7f47586edf",
+   "english": "Shadow Moon",
+   "object": 124,
+   "x": 8,
+   "y": 0,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     320,
+     464,
+     336
+    ]
+   ]
+  },
+  {
+   "id": "fe0921170b",
+   "english": "Ikadevil",
+   "object": 125,
+   "x": 16,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     336,
+     448,
+     352
+    ]
+   ]
+  },
+  {
+   "id": "c119546c3e",
+   "english": "Garagaranda",
+   "object": 126,
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     408,
+     352,
+     456,
+     368
+    ]
+   ]
+  },
+  {
+   "id": "fddc87183d",
+   "english": "Combatman",
+   "object": 127,
+   "x": 14,
+   "y": 1,
+   "width": 44,
+   "height": 14,
+   "texture": [
+    [
+     408,
+     368,
+     456,
+     384
+    ]
+   ]
+  }
+ ]
+}

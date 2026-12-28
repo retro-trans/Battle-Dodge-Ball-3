@@ -1,0 +1,41 @@
+{
+ "member": "20b",
+ "screen": "defeat, Continue",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "cdefb894af",
+   "english": "Continue",
+   "object": 1,
+   "x": 207,
+   "y": 158,
+   "width": 66,
+   "height": 15,
+   "texture": [
+    [
+     104,
+     8,
+     176,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "ee301f8eb8",
+   "english": "Back to Title",
+   "object": 2,
+   "x": 207,
+   "y": 191,
+   "width": 66,
+   "height": 14,
+   "texture": [
+    [
+     176,
+     8,
+     248,
+     24
+    ]
+   ]
+  }
+ ]
+}

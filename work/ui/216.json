@@ -1,0 +1,833 @@
+{
+ "member": "216",
+ "screen": "staff roll 1",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "0fc260323d",
+   "english": "\"Battle Dodge Ball 3\"",
+   "object": 0,
+   "x": 194,
+   "y": 160,
+   "width": 92,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     0,
+     96,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "f22b1e3835",
+   "english": "Production Staff",
+   "object": 0,
+   "x": 208,
+   "y": 179,
+   "width": 64,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "69b6a73157",
+   "english": "Game Production",
+   "object": 1,
+   "x": 208,
+   "y": 135,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     32,
+     24,
+     48
+    ],
+    [
+     0,
+     16,
+     32,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "2360e00426",
+   "english": "INTI CREATES CO., LTD.",
+   "object": 1,
+   "x": 164,
+   "y": 152,
+   "width": 144,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     48,
+     64,
+     64
+    ],
+    [
+     0,
+     64,
+     80,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "de67bd4494",
+   "english": "Planner",
+   "object": 1,
+   "x": 216,
+   "y": 186,
+   "width": 39,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     80,
+     40,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "65cdc27c7a",
+   "english": "Yuichiro Iida",
+   "object": 1,
+   "x": 195,
+   "y": 203,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     96,
+     80,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "a1b4df0051",
+   "english": "Character Chief",
+   "object": 2,
+   "x": 200,
+   "y": 136,
+   "width": 72,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     112,
+     48,
+     128
+    ],
+    [
+     48,
+     112,
+     72,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "2976949845",
+   "english": "Hiroki Miyazawa",
+   "object": 2,
+   "x": 204,
+   "y": 151,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     128,
+     64,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "6dddd9dde2",
+   "english": "Character Staff",
+   "object": 2,
+   "x": 196,
+   "y": 187,
+   "width": 80,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     112,
+     48,
+     128
+    ],
+    [
+     32,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "add436a930",
+   "english": "Yuta Watanabe",
+   "object": 2,
+   "x": 204,
+   "y": 202,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     144,
+     64,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "41060045c6",
+   "english": "Dot Com Ltd.",
+   "object": 3,
+   "x": 184,
+   "y": 134,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     160,
+     32,
+     176
+    ],
+    [
+     32,
+     160,
+     80,
+     176
+    ],
+    [
+     32,
+     48,
+     64,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "b228ada32c",
+   "english": "Tomoki Hamuro",
+   "object": 3,
+   "x": 160,
+   "y": 169,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     176,
+     56,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "49512803cc",
+   "english": "Teruyuki Hiraoka",
+   "object": 3,
+   "x": 249,
+   "y": 169,
+   "width": 72,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     192,
+     72,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "3c85098418",
+   "english": "Yoshimi Ueda",
+   "object": 3,
+   "x": 212,
+   "y": 185,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     208,
+     56,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "3b59efbb86",
+   "english": "BG Chief",
+   "object": 4,
+   "x": 220,
+   "y": 134,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     224,
+     16,
+     240
+    ],
+    [
+     48,
+     112,
+     72,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "1951ca08c7",
+   "english": "Eri Furukawa",
+   "object": 4,
+   "x": 212,
+   "y": 152,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     240,
+     56,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "146dbaa79a",
+   "english": "BG Staff",
+   "object": 4,
+   "x": 216,
+   "y": 185,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     224,
+     16,
+     240
+    ],
+    [
+     32,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "3ea4d45919",
+   "english": "Munehiro Araki",
+   "object": 4,
+   "x": 208,
+   "y": 203,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     0,
+     160,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "f8498eb7e4",
+   "english": "Lead Programmer",
+   "object": 5,
+   "x": 211,
+   "y": 134,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     16,
+     120,
+     32
+    ],
+    [
+     120,
+     16,
+     160,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "81254606eb",
+   "english": "Hirokazu Kawagishi",
+   "object": 5,
+   "x": 207,
+   "y": 151,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     32,
+     168,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "e2b8798975",
+   "english": "Programmers",
+   "object": 5,
+   "x": 223,
+   "y": 185,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     120,
+     16,
+     160,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "152356cc14",
+   "english": "Hironori Ikeda",
+   "object": 5,
+   "x": 256,
+   "y": 202,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     64,
+     160,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "4f0b3ec207",
+   "english": "Ryosuke Sato",
+   "object": 5,
+   "x": 160,
+   "y": 204,
+   "width": 72,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     48,
+     168,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "6bb1b3c830",
+   "english": "Support Programmers",
+   "object": 6,
+   "x": 204,
+   "y": 151,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     80,
+     128,
+     96
+    ],
+    [
+     120,
+     16,
+     160,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "38caa6514f",
+   "english": "Mami Sakaguchi",
+   "object": 6,
+   "x": 168,
+   "y": 168,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     96,
+     152,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "190dbea2ce",
+   "english": "Ko Tanaka",
+   "object": 6,
+   "x": 264,
+   "y": 169,
+   "width": 48,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     128,
+     144,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "fd2989116c",
+   "english": "Makoto Takebe",
+   "object": 6,
+   "x": 213,
+   "y": 185,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     112,
+     152,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "1dbebeb073",
+   "english": "Sound Producer",
+   "object": 7,
+   "x": 196,
+   "y": 127,
+   "width": 87,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     144,
+     128,
+     160
+    ],
+    [
+     128,
+     144,
+     184,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "35d73b3aa9",
+   "english": "Ippo Yamada",
+   "object": 7,
+   "x": 208,
+   "y": 144,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     160,
+     160,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "e74f324cdb",
+   "english": "Sound",
+   "object": 7,
+   "x": 224,
+   "y": 178,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     144,
+     128,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "5020d02a2d",
+   "english": "Holly QA",
+   "object": 7,
+   "x": 220,
+   "y": 195,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     176,
+     136,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "226df29989",
+   "english": "Hiroki Isogai",
+   "object": 7,
+   "x": 248,
+   "y": 212,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     208,
+     160,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "0e1f515db6",
+   "english": "Ryo Kawakami",
+   "object": 7,
+   "x": 168,
+   "y": 213,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     192,
+     160,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "f41cd5defb",
+   "english": "Special Thanks",
+   "object": 8,
+   "x": 208,
+   "y": 134,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     224,
+     168,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "cb41c1d976",
+   "english": "Masaya Suzuki",
+   "object": 8,
+   "x": 264,
+   "y": 151,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     16,
+     224,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "9be1ea62fc",
+   "english": "Kunihito Takashima",
+   "object": 8,
+   "x": 160,
+   "y": 152,
+   "width": 71,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     240,
+     168,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "93b2e3a619",
+   "english": "Yoshihisa Tsuda",
+   "object": 8,
+   "x": 168,
+   "y": 168,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     0,
+     224,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "aaa95473c8",
+   "english": "Toyohiro Serita",
+   "object": 8,
+   "x": 260,
+   "y": 170,
+   "width": 64,
+   "height": 13,
+   "texture": [
+    [
+     168,
+     32,
+     232,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "adf26fdf35",
+   "english": "INTI CREATES",
+   "object": 8,
+   "x": 168,
+   "y": 204,
+   "width": 80,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     64,
+     80,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "315396ce35",
+   "english": "All Staff",
+   "object": 8,
+   "x": 256,
+   "y": 204,
+   "width": 56,
+   "height": 13,
+   "texture": [
+    [
+     32,
+     16,
+     64,
+     32
+    ],
+    [
+     24,
+     32,
+     48,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "19789ce6c2",
+   "english": "Production Manager",
+   "object": 9,
+   "x": 200,
+   "y": 134,
+   "width": 79,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     48,
+     216,
+     64
+    ],
+    [
+     0,
+     16,
+     32,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "948c1af8ae",
+   "english": "Masahiro Mizukoshi",
+   "object": 9,
+   "x": 204,
+   "y": 151,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     64,
+     240,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "df5254f781",
+   "english": "Producer",
+   "object": 9,
+   "x": 211,
+   "y": 185,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     144,
+     184,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "7b240747bd",
+   "english": "Takuya Aizu",
+   "object": 9,
+   "x": 211,
+   "y": 202,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     80,
+     224,
+     96
+    ]
+   ]
+  }
+ ]
+}

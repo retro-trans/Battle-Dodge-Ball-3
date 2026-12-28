@@ -1,0 +1,234 @@
+{
+ "member": "211",
+ "screen": "stage select",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "341f75cd66",
+   "english": "Stage Select",
+   "object": 0,
+   "x": 32,
+   "y": 13,
+   "width": 67,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     0,
+     88,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "f26a7aa7cc",
+   "english": "OK",
+   "object": 3,
+   "x": 125,
+   "y": 250,
+   "width": 29,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     16,
+     176,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "ec248bb015",
+   "english": "Menu",
+   "object": 3,
+   "x": 262,
+   "y": 250,
+   "width": 33,
+   "height": 13,
+   "texture": [
+    [
+     192,
+     48,
+     232,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "f26a7aa7cc",
+   "english": "OK",
+   "object": 4,
+   "x": 180,
+   "y": 250,
+   "width": 29,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     16,
+     176,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "db7b43a89a",
+   "english": "Back",
+   "object": 4,
+   "x": 237,
+   "y": 250,
+   "width": 23,
+   "height": 14,
+   "texture": [
+    [
+     112,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "dd3b9d33e0",
+   "english": "Wins to title:",
+   "object": 5,
+   "x": 319,
+   "y": 9,
+   "width": 85,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     32,
+     232,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "c473ae5873",
+   "english": "-",
+   "object": 5,
+   "x": 430,
+   "y": 10,
+   "width": 14,
+   "height": 14,
+   "texture": [
+    [
+     232,
+     32,
+     248,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "8787da060c",
+   "english": "Continue",
+   "object": 7,
+   "x": 207,
+   "y": 98,
+   "width": 66,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     232,
+     80,
+     248
+    ]
+   ]
+  },
+  {
+   "id": "1dcb3de84c",
+   "english": "Back to Title",
+   "object": 7,
+   "x": 207,
+   "y": 131,
+   "width": 66,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     232,
+     152,
+     248
+    ]
+   ]
+  },
+  {
+   "id": "5812cce1bb",
+   "english": "Continue",
+   "object": 8,
+   "x": 207,
+   "y": 98,
+   "width": 66,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     240,
+     248,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "c0273b240a",
+   "english": "Back to Title",
+   "object": 9,
+   "x": 207,
+   "y": 131,
+   "width": 66,
+   "height": 14,
+   "texture": [
+    [
+     184,
+     0,
+     256,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "68551591e2",
+   "english": "Back to Game",
+   "object": 10,
+   "x": 262,
+   "y": 249,
+   "width": 57,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     232,
+     32,
+     248
+    ],
+    [
+     114,
+     232,
+     146,
+     248
+    ]
+   ]
+  },
+  {
+   "id": "f26a7aa7cc",
+   "english": "OK",
+   "object": 10,
+   "x": 180,
+   "y": 250,
+   "width": 29,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     16,
+     176,
+     32
+    ]
+   ]
+  }
+ ]
+}

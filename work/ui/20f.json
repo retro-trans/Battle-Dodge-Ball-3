@@ -1,0 +1,41 @@
+{
+ "member": "20f",
+ "screen": "pause",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "0a780642b8",
+   "english": "Controls",
+   "object": 4,
+   "x": 210,
+   "y": 140,
+   "width": 60,
+   "height": 14,
+   "texture": [
+    [
+     64,
+     8,
+     128,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "cae345e4c1",
+   "english": "Back to Game",
+   "object": 5,
+   "x": 212,
+   "y": 163,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     8,
+     184,
+     24
+    ]
+   ]
+  }
+ ]
+}

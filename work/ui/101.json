@@ -1,0 +1,75 @@
+{
+ "member": "101",
+ "screen": "yes / no window",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "09d7e5e405",
+   "english": "Yes",
+   "object": 21,
+   "x": 208,
+   "y": 98,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     40,
+     0,
+     64,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "79fbeaa5f7",
+   "english": "No",
+   "object": 21,
+   "x": 245,
+   "y": 98,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     0,
+     96,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "14d17abb6a",
+   "english": "Yes",
+   "object": 22,
+   "x": 208,
+   "y": 98,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     40,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "e1b5fdc794",
+   "english": "No",
+   "object": 23,
+   "x": 245,
+   "y": 98,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     16,
+     96,
+     32
+    ]
+   ]
+  }
+ ]
+}

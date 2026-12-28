@@ -1,0 +1,533 @@
+{
+ "610:0": [
+  "Freedom"
+ ],
+ "610:1": [
+  "Justice"
+ ],
+ "610:2": [
+  "Destiny"
+ ],
+ "610:3": [
+  "Strike Dagger"
+ ],
+ "610:4": [
+  "God"
+ ],
+ "610:5": [
+  "Wing Zero"
+ ],
+ "610:6": [
+  "Turn A"
+ ],
+ "610:7": [
+  "Kapool"
+ ],
+ "610:8": [
+  "Turn X"
+ ],
+ "610:9": [
+  "Providence"
+ ],
+ "610:10": [
+  "Epyon"
+ ],
+ "610:11": [
+  "Death Army"
+ ],
+ "610:12": [
+  "Zero"
+ ],
+ "610:13": [
+  "Leo"
+ ],
+ "610:14": [
+  "Mebius"
+ ],
+ "610:15": [
+  "Max"
+ ],
+ "610:16": [
+  "Tiga"
+ ],
+ "610:17": [
+  "Gaia V2"
+ ],
+ "610:18": [
+  "Cosmos Luna"
+ ],
+ "610:19": [
+  "Dyna Miracle"
+ ],
+ "610:20": [
+  "Belial"
+ ],
+ "610:21": [
+  "Kyrieloid"
+ ],
+ "610:22": [
+  "Gan-Q"
+ ],
+ "610:23": [
+  "Darklops Zero"
+ ],
+ "610:24": [
+  "OOO"
+ ],
+ "610:25": [
+  "Double"
+ ],
+ "610:26": [
+  "Den-O"
+ ],
+ "610:27": [
+  "Taka Candroid"
+ ],
+ "610:28": [
+  "Decade"
+ ],
+ "610:29": [
+  "Diend"
+ ],
+ "610:30": [
+  "Kuuga"
+ ],
+ "610:31": [
+  "Riotrooper"
+ ],
+ "610:32": [
+  "Birth"
+ ],
+ "610:33": [
+  "Accel"
+ ],
+ "610:34": [
+  "Zeronos"
+ ],
+ "610:35": [
+  "Gorilla Candroid"
+ ],
+ "610:36": [
+  "F91"
+ ],
+ "610:37": [
+  "Zeta"
+ ],
+ "610:38": [
+  "Alex"
+ ],
+ "610:39": [
+  "GM"
+ ],
+ "610:40": [
+  "Knight Gundam"
+ ],
+ "610:41": [
+  "Fencer Zeta"
+ ],
+ "610:42": [
+  "Wizard Nu"
+ ],
+ "610:43": [
+  "Warrior Jegan"
+ ],
+ "610:44": [
+  "Beginna Ghina"
+ ],
+ "610:45": [
+  "Zeong"
+ ],
+ "610:46": [
+  "Sazabi"
+ ],
+ "610:47": [
+  "Zaku II"
+ ],
+ "610:48": [
+  "Great"
+ ],
+ "610:49": [
+  "Taro"
+ ],
+ "610:50": [
+  "Seven"
+ ],
+ "610:51": [
+  "Ultraman"
+ ],
+ "610:52": [
+  "Zetton"
+ ],
+ "610:53": [
+  "Ace Killer"
+ ],
+ "610:54": [
+  "Gomora"
+ ],
+ "610:55": [
+  "Alien Baltan"
+ ],
+ "610:56": [
+  "Black RX"
+ ],
+ "610:57": [
+  "Amazon"
+ ],
+ "610:58": [
+  "V3"
+ ],
+ "610:59": [
+  "Rider 1"
+ ],
+ "610:60": [
+  "Shadow Moon"
+ ],
+ "610:61": [
+  "Ikadevil"
+ ],
+ "610:62": [
+  "Garagaranda"
+ ],
+ "610:63": [
+  "Combatman"
+ ],
+ "610:64": [
+  "GM"
+ ],
+ "610:65": [
+  "Strike Dagger"
+ ],
+ "610:66": [
+  "Kapool"
+ ],
+ "610:67": [
+  "Warrior Jegan"
+ ],
+ "610:68": [
+  "Ultraman"
+ ],
+ "610:69": [
+  "Dyna Miracle"
+ ],
+ "610:70": [
+  "Max"
+ ],
+ "610:71": [
+  "Rider 1"
+ ],
+ "610:72": [
+  "Riotrooper"
+ ],
+ "610:73": [
+  "Taka Candroid"
+ ],
+ "610:74": [
+  "Freedom"
+ ],
+ "610:75": [
+  "Justice"
+ ],
+ "610:76": [
+  "Destiny"
+ ],
+ "610:77": [
+  "OOO"
+ ],
+ "610:78": [
+  "Double"
+ ],
+ "610:79": [
+  "Den-O"
+ ],
+ "610:80": [
+  "Zero"
+ ],
+ "610:81": [
+  "Leo"
+ ],
+ "610:82": [
+  "Mebius"
+ ],
+ "610:83": [
+  "Copy"
+ ],
+ "610:84": [
+  "Copy"
+ ],
+ "610:85": [
+  "Copy"
+ ],
+ "610:86": [
+  "Copy"
+ ],
+ "610:87": [
+  "Copy"
+ ],
+ "610:88": [
+  "Ace"
+ ],
+ "610:89": [
+  "Pigmon"
+ ],
+ "610:90": [
+  "Tournament Host GM"
+ ],
+ "610:91": [
+  "Spectator"
+ ],
+ "610:92": [
+  "Spectator A"
+ ],
+ "610:93": [
+  "Spectator B"
+ ],
+ "610:95": [
+  "???"
+ ],
+ "610:96": [
+  "Mysterious Voice"
+ ],
+ "610:97": [
+  "Turn X, Belial, Shadow Moon"
+ ],
+ "611:0": [
+  "Cyber Arm: Shot +20 EXP.|200 GP each."
+ ],
+ "611:1": [
+  "Super Leggers: Footwork +20 EXP.|200 GP each."
+ ],
+ "611:2": [
+  "Battle Protector: Defense +20 EXP.|300 GP each."
+ ],
+ "611:3": [
+  "Angel's Feather Duster: Jump +20 EXP.|150 GP each."
+ ],
+ "611:4": [
+  "Life Up: Stamina +20 EXP.|200 GP each."
+ ],
+ "611:5": [
+  "Heal Capsule: restores 20 HP.|100 GP each."
+ ],
+ "611:6": [
+  "Super Heal Capsule: restores all HP.|500 GP each."
+ ],
+ "611:7": [
+  "SP Charge: charges 5 points of SP.|800 GP each."
+ ],
+ "611:8": [
+  "Save your data."
+ ],
+ "611:9": [
+  "Load your data."
+ ],
+ "611:10": [
+  "You don't have enough GP."
+ ],
+ "611:11": [
+  "This is the RPG map screen.|Touch an enemy to start a match."
+ ],
+ "611:12": [
+  "This is the planet travel demo.|Triangle button: next screen."
+ ],
+ "623:0": [
+  "Freedom Gundam"
+ ],
+ "623:1": [
+  "Justice Gundam"
+ ],
+ "623:2": [
+  "Destiny Gundam"
+ ],
+ "623:3": [
+  "Strike Dagger"
+ ],
+ "623:4": [
+  "God Gundam"
+ ],
+ "623:5": [
+  "Wing Gundam Zero"
+ ],
+ "623:6": [
+  "Turn A Gundam"
+ ],
+ "623:7": [
+  "Kapool"
+ ],
+ "623:8": [
+  "Turn X"
+ ],
+ "623:9": [
+  "Providence Gundam"
+ ],
+ "623:10": [
+  "Gundam Epyon"
+ ],
+ "623:11": [
+  "Death Army"
+ ],
+ "623:12": [
+  "Ultraman Zero"
+ ],
+ "623:13": [
+  "Ultraman Leo"
+ ],
+ "623:14": [
+  "Ultraman Mebius"
+ ],
+ "623:15": [
+  "Ultraman Max"
+ ],
+ "623:16": [
+  "Ultraman Tiga"
+ ],
+ "623:17": [
+  "Ultraman Gaia V2"
+ ],
+ "623:18": [
+  "Ultraman Cosmos Luna"
+ ],
+ "623:19": [
+  "Ultraman Dyna Miracle"
+ ],
+ "623:20": [
+  "Ultraman Belial"
+ ],
+ "623:21": [
+  "Kyrieloid"
+ ],
+ "623:22": [
+  "Gan-Q"
+ ],
+ "623:23": [
+  "Darklops Zero"
+ ],
+ "623:24": [
+  "Kamen Rider OOO"
+ ],
+ "623:25": [
+  "Kamen Rider Double"
+ ],
+ "623:26": [
+  "Kamen Rider Den-O"
+ ],
+ "623:27": [
+  "Taka Candroid"
+ ],
+ "623:28": [
+  "Kamen Rider Decade"
+ ],
+ "623:29": [
+  "Kamen Rider Diend"
+ ],
+ "623:30": [
+  "Kamen Rider Kuuga"
+ ],
+ "623:31": [
+  "Riotrooper"
+ ],
+ "623:32": [
+  "Kamen Rider Birth"
+ ],
+ "623:33": [
+  "Kamen Rider Accel"
+ ],
+ "623:34": [
+  "Kamen Rider Zeronos"
+ ],
+ "623:35": [
+  "Gorilla Candroid"
+ ],
+ "623:36": [
+  "Gundam F91"
+ ],
+ "623:37": [
+  "Zeta Gundam"
+ ],
+ "623:38": [
+  "Alex"
+ ],
+ "623:39": [
+  "GM"
+ ],
+ "623:40": [
+  "Knight Gundam"
+ ],
+ "623:41": [
+  "Fencer Zeta"
+ ],
+ "623:42": [
+  "Wizard Nu"
+ ],
+ "623:43": [
+  "Warrior Jegan"
+ ],
+ "623:44": [
+  "Beginna Ghina"
+ ],
+ "623:45": [
+  "Zeong"
+ ],
+ "623:46": [
+  "Sazabi"
+ ],
+ "623:47": [
+  "Zaku II"
+ ],
+ "623:48": [
+  "Ultraman Great"
+ ],
+ "623:49": [
+  "Ultraman Taro"
+ ],
+ "623:50": [
+  "Ultraseven"
+ ],
+ "623:51": [
+  "Ultraman"
+ ],
+ "623:52": [
+  "Zetton"
+ ],
+ "623:53": [
+  "Ace Killer"
+ ],
+ "623:54": [
+  "Gomora"
+ ],
+ "623:55": [
+  "Alien Baltan"
+ ],
+ "623:56": [
+  "Kamen Rider Black RX"
+ ],
+ "623:57": [
+  "Kamen Rider Amazon"
+ ],
+ "623:58": [
+  "Kamen Rider V3"
+ ],
+ "623:59": [
+  "Kamen Rider 1"
+ ],
+ "623:60": [
+  "Shadow Moon"
+ ],
+ "623:61": [
+  "Ikadevil"
+ ],
+ "623:62": [
+  "Garagaranda"
+ ],
+ "623:63": [
+  "Shocker Combatman"
+ ],
+ "627:0": [
+  "Use the directional buttons to move your character! Press Up in front of a shop or a building to go inside!"
+ ],
+ "627:1": [
+  "Where the road splits up and down, press Up or Down to pick your path!"
+ ],
+ "627:2": [
+  "Bump into a character walking around and they'll challenge you! Win the match to earn prize money!"
+ ]
+}

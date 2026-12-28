@@ -1,0 +1,872 @@
+{
+ "member": "208",
+ "screen": "trade / recruit",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "3ff1d6cf55",
+   "english": "Trade away who?",
+   "object": 0,
+   "x": 44,
+   "y": 59,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     168,
+     64,
+     224,
+     80
+    ],
+    [
+     32,
+     80,
+     64,
+     96
+    ],
+    [
+     144,
+     64,
+     168,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "311334b525",
+   "english": "Team Members",
+   "object": 0,
+   "x": 66,
+   "y": 104,
+   "width": 68,
+   "height": 15,
+   "texture": [
+    [
+     88,
+     16,
+     112,
+     32
+    ],
+    [
+     112,
+     0,
+     144,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "e5c0e929a9",
+   "english": "Trade for who?",
+   "object": 1,
+   "x": 52,
+   "y": 59,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     184,
+     64,
+     224,
+     80
+    ],
+    [
+     32,
+     80,
+     64,
+     96
+    ],
+    [
+     144,
+     80,
+     168,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "8358ea3f00",
+   "english": "Their Members",
+   "object": 1,
+   "x": 66,
+   "y": 104,
+   "width": 68,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     0,
+     144,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     88,
+     0,
+     144,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "2578b37dba",
+   "english": "Finish trading?",
+   "object": 4,
+   "x": 186,
+   "y": 106,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     32,
+     80,
+     144,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "01b4d678e2",
+   "english": "Yes",
+   "object": 4,
+   "x": 208,
+   "y": 133,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     64,
+     88,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "fb1ae8f234",
+   "english": "No",
+   "object": 4,
+   "x": 246,
+   "y": 133,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     88,
+     64,
+     120,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "0302cbec27",
+   "english": "-",
+   "object": 5,
+   "x": 275,
+   "y": 75,
+   "width": 8,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     80,
+     72,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "d64c879436",
+   "english": "joins your team. OK?",
+   "object": 5,
+   "x": 171,
+   "y": 93,
+   "width": 138,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     96,
+     208,
+     112
+    ],
+    [
+     144,
+     112,
+     224,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "01b4d678e2",
+   "english": "Yes",
+   "object": 5,
+   "x": 208,
+   "y": 122,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     64,
+     88,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "fb1ae8f234",
+   "english": "No",
+   "object": 5,
+   "x": 247,
+   "y": 122,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     88,
+     64,
+     120,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 10,
+   "x": 67,
+   "y": 22,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 10,
+   "x": 59,
+   "y": 39,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 11,
+   "x": 67,
+   "y": 22,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 11,
+   "x": 59,
+   "y": 39,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "832d845ee4",
+   "english": "Yes",
+   "object": 12,
+   "x": 0,
+   "y": 2,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     64,
+     48,
+     88,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "3f78fc26ab",
+   "english": "No",
+   "object": 13,
+   "x": 0,
+   "y": 2,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     88,
+     48,
+     120,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "e951abeaaa",
+   "english": "Back",
+   "object": 15,
+   "x": 265,
+   "y": 250,
+   "width": 23,
+   "height": 14,
+   "texture": [
+    [
+     192,
+     0,
+     216,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "1f65e2ca91",
+   "english": "HP:",
+   "object": 17,
+   "x": 310,
+   "y": 39,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     32,
+     48,
+     56,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 17,
+   "x": 358,
+   "y": 40,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "d7a644a366",
+   "english": "SP:",
+   "object": 17,
+   "x": 310,
+   "y": 59,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     32,
+     64,
+     56,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 17,
+   "x": 350,
+   "y": 60,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "ac6648c29f",
+   "english": "~EXP LEFT",
+   "object": 17,
+   "x": 380,
+   "y": 98,
+   "width": 32,
+   "height": 7,
+   "texture": [
+    [
+     96,
+     32,
+     128,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "c7df836b06",
+   "english": "Shot",
+   "object": 17,
+   "x": 256,
+   "y": 114,
+   "width": 34,
+   "height": 13,
+   "texture": [
+    [
+     144,
+     32,
+     184,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "646fe23645",
+   "english": "Footwork",
+   "object": 17,
+   "x": 256,
+   "y": 136,
+   "width": 49,
+   "height": 13,
+   "texture": [
+    [
+     184,
+     32,
+     240,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "23366e6196",
+   "english": "Defense",
+   "object": 17,
+   "x": 256,
+   "y": 156,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     48,
+     208,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "5ce2610039",
+   "english": "Jump",
+   "object": 17,
+   "x": 256,
+   "y": 178,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     184,
+     48,
+     208,
+     64
+    ],
+    [
+     181,
+     48,
+     189,
+     64
+    ],
+    [
+     208,
+     48,
+     248,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "3d4832beb2",
+   "english": "Stamina",
+   "object": 17,
+   "x": 256,
+   "y": 202,
+   "width": 43,
+   "height": 13,
+   "texture": [
+    [
+     184,
+     48,
+     208,
+     64
+    ],
+    [
+     181,
+     48,
+     189,
+     64
+    ],
+    [
+     216,
+     0,
+     240,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "730ae739cd",
+   "english": "Finish",
+   "object": 21,
+   "x": 229,
+   "y": 250,
+   "width": 44,
+   "height": 14,
+   "texture": [
+    [
+     208,
+     16,
+     256,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "e951abeaaa",
+   "english": "Back",
+   "object": 22,
+   "x": 237,
+   "y": 250,
+   "width": 23,
+   "height": 14,
+   "texture": [
+    [
+     192,
+     0,
+     216,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "e951abeaaa",
+   "english": "Back",
+   "object": 23,
+   "x": 265,
+   "y": 250,
+   "width": 23,
+   "height": 14,
+   "texture": [
+    [
+     192,
+     0,
+     216,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "2b25576692",
+   "english": "Recruit who?",
+   "object": 25,
+   "x": 52,
+   "y": 59,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     64,
+     168,
+     80
+    ],
+    [
+     168,
+     80,
+     200,
+     96
+    ],
+    [
+     184,
+     64,
+     224,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "8358ea3f00",
+   "english": "Their Members",
+   "object": 25,
+   "x": 66,
+   "y": 104,
+   "width": 68,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     0,
+     144,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     88,
+     0,
+     144,
+     16
+    ],
+    [
+     80,
+     0,
+     88,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "1f65e2ca91",
+   "english": "HP:",
+   "object": 27,
+   "x": 310,
+   "y": 39,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     32,
+     48,
+     56,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 27,
+   "x": 358,
+   "y": 40,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "d7a644a366",
+   "english": "SP:",
+   "object": 27,
+   "x": 310,
+   "y": 59,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     0,
+     88,
+     16
+    ],
+    [
+     32,
+     64,
+     56,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 27,
+   "x": 350,
+   "y": 60,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     16,
+     136,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "ac6648c29f",
+   "english": "~EXP LEFT",
+   "object": 27,
+   "x": 380,
+   "y": 98,
+   "width": 32,
+   "height": 7,
+   "texture": [
+    [
+     96,
+     32,
+     128,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "c7df836b06",
+   "english": "Shot",
+   "object": 27,
+   "x": 256,
+   "y": 114,
+   "width": 34,
+   "height": 13,
+   "texture": [
+    [
+     144,
+     32,
+     184,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "646fe23645",
+   "english": "Footwork",
+   "object": 27,
+   "x": 256,
+   "y": 136,
+   "width": 49,
+   "height": 13,
+   "texture": [
+    [
+     184,
+     32,
+     240,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "258816b57c",
+   "english": "Jump",
+   "object": 27,
+   "x": 256,
+   "y": 156,
+   "width": 35,
+   "height": 15,
+   "texture": [
+    [
+     208,
+     48,
+     248,
+     64
+    ]
+   ]
+  }
+ ]
+}

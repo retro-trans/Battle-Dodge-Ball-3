@@ -1,0 +1,585 @@
+{
+ "member": "205",
+ "screen": "league team names",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "302172b21a",
+   "english": "Monster Crushers",
+   "object": 0,
+   "x": 8,
+   "y": 0,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     0,
+     128,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "239aec9491",
+   "english": "Mobile Suit Killers",
+   "object": 1,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     16,
+     128,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "fe68443765",
+   "english": "Gundam Heroes",
+   "object": 2,
+   "x": 20,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     32,
+     128,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "ca772aa257",
+   "english": "Greatest Riders",
+   "object": 3,
+   "x": 12,
+   "y": 0,
+   "width": 88,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     48,
+     128,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "1f9126fe41",
+   "english": "Ultra Fighters",
+   "object": 4,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     64,
+     128,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "4cc8c592c1",
+   "english": "Shocker Eagles",
+   "object": 5,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     80,
+     128,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "978510f5b1",
+   "english": "Knight Dragons",
+   "object": 6,
+   "x": 24,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     96,
+     128,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "a55aa670d1",
+   "english": "C.E. Gundams",
+   "object": 7,
+   "x": 23,
+   "y": 0,
+   "width": 67,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     112,
+     128,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "21a42907ea",
+   "english": "Gundam Nineties",
+   "object": 8,
+   "x": 13,
+   "y": 0,
+   "width": 86,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     128,
+     128,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "34744ae675",
+   "english": "Dark Gundams",
+   "object": 9,
+   "x": 24,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     144,
+     128,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "2e09867e3c",
+   "english": "Ultimate Futures",
+   "object": 10,
+   "x": 0,
+   "y": 0,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     160,
+     128,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "16e2c4da92",
+   "english": "Ultra Glitters",
+   "object": 11,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     176,
+     128,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "15b26f12e4",
+   "english": "Monster Breakers",
+   "object": 12,
+   "x": 12,
+   "y": 0,
+   "width": 88,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     192,
+     128,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "30a9c0e156",
+   "english": "Let's Go Riders",
+   "object": 13,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     208,
+     128,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "f21cbb1f87",
+   "english": "Dimension Riders",
+   "object": 14,
+   "x": 8,
+   "y": 0,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     224,
+     128,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "18e2c39394",
+   "english": "Rival Riders",
+   "object": 15,
+   "x": 20,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     240,
+     128,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "156f324cd7",
+   "english": "Monster Crushers",
+   "object": 16,
+   "x": 8,
+   "y": 0,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     0,
+     240,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "e5770ab8cd",
+   "english": "Mobile Suit Killers",
+   "object": 17,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     16,
+     240,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "d01fd792d9",
+   "english": "Gundam Heroes",
+   "object": 18,
+   "x": 20,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     32,
+     240,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "5b3ad822b5",
+   "english": "Greatest Riders",
+   "object": 19,
+   "x": 12,
+   "y": 0,
+   "width": 88,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     48,
+     240,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "e17a17345b",
+   "english": "Ultra Fighters",
+   "object": 20,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     64,
+     240,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "91ae75545c",
+   "english": "Shocker Eagles",
+   "object": 21,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     80,
+     240,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "7a1c8b09d8",
+   "english": "Knight Dragons",
+   "object": 22,
+   "x": 24,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     96,
+     240,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "862ec3f0aa",
+   "english": "C.E. Gundams",
+   "object": 23,
+   "x": 23,
+   "y": 0,
+   "width": 67,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     112,
+     240,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "d3cccb4ab1",
+   "english": "Gundam Nineties",
+   "object": 24,
+   "x": 13,
+   "y": 0,
+   "width": 86,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     128,
+     240,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "dc9fce79df",
+   "english": "Dark Gundams",
+   "object": 25,
+   "x": 24,
+   "y": 0,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     144,
+     240,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "b4a6bdd873",
+   "english": "Ultimate Futures",
+   "object": 26,
+   "x": 0,
+   "y": 0,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     160,
+     240,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "aa2598f98e",
+   "english": "Ultra Glitters",
+   "object": 27,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     176,
+     240,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "b18605c199",
+   "english": "Monster Breakers",
+   "object": 28,
+   "x": 12,
+   "y": 0,
+   "width": 88,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     192,
+     240,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "615d7378be",
+   "english": "Let's Go Riders",
+   "object": 29,
+   "x": 16,
+   "y": 0,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     208,
+     240,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "0fed15d0f5",
+   "english": "Dimension Riders",
+   "object": 30,
+   "x": 8,
+   "y": 0,
+   "width": 96,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     224,
+     240,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "50dcf64554",
+   "english": "Rival Riders",
+   "object": 31,
+   "x": 20,
+   "y": 0,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     240,
+     240,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "1f16d45e6b",
+   "english": "Original Team",
+   "object": 32,
+   "x": 24,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     256,
+     128,
+     272
+    ]
+   ]
+  },
+  {
+   "id": "79314917ea",
+   "english": "Original Team",
+   "object": 33,
+   "x": 24,
+   "y": 0,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     256,
+     240,
+     272
+    ]
+   ]
+  }
+ ]
+}

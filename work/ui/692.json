@@ -1,0 +1,41 @@
+{
+ "member": "692",
+ "screen": "tournament bracket, progress",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "2e5f30caec",
+   "english": "Evil",
+   "object": 0,
+   "x": 40,
+   "y": 200,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     64,
+     112,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "9f68e40ccb",
+   "english": "Flames",
+   "object": 0,
+   "x": 56,
+   "y": 220,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     80,
+     120,
+     96
+    ]
+   ]
+  }
+ ]
+}

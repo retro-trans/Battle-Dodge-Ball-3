@@ -1,0 +1,1641 @@
+{
+ "member": "209",
+ "screen": "team and character select, load team",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "064b8e8e72",
+   "english": "Team Select",
+   "object": 0,
+   "x": 26,
+   "y": 16,
+   "width": 59,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     80,
+     160,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "08910d2a36",
+   "english": "Choose a team",
+   "object": 0,
+   "x": 49,
+   "y": 59,
+   "width": 101,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     216,
+     256,
+     232
+    ],
+    [
+     96,
+     80,
+     120,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 275,
+   "y": 24,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 315,
+   "y": 25,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 275,
+   "y": 40,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 307,
+   "y": 41,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 299,
+   "y": 84,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 339,
+   "y": 85,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 299,
+   "y": 100,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 331,
+   "y": 101,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 323,
+   "y": 144,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 363,
+   "y": 145,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 323,
+   "y": 160,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 355,
+   "y": 161,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 347,
+   "y": 205,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 387,
+   "y": 206,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 3,
+   "x": 347,
+   "y": 221,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 3,
+   "x": 379,
+   "y": 222,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "43b899b49c",
+   "english": "Use this team?",
+   "object": 4,
+   "x": 190,
+   "y": 99,
+   "width": 100,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     208,
+     120,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "01b4d678e2",
+   "english": "Yes",
+   "object": 4,
+   "x": 207,
+   "y": 134,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     48,
+     184,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "fb1ae8f234",
+   "english": "No",
+   "object": 4,
+   "x": 247,
+   "y": 134,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     64,
+     192,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "832d845ee4",
+   "english": "Yes",
+   "object": 5,
+   "x": 207,
+   "y": 134,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     208,
+     0,
+     232,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "3f78fc26ab",
+   "english": "No",
+   "object": 6,
+   "x": 247,
+   "y": 134,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     208,
+     16,
+     240,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "1d9f24528c",
+   "english": "Characters",
+   "object": 7,
+   "x": 25,
+   "y": 15,
+   "width": 62,
+   "height": 13,
+   "texture": [
+    [
+     120,
+     80,
+     160,
+     96
+    ],
+    [
+     96,
+     96,
+     128,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "e482c960a5",
+   "english": "Pick a character",
+   "object": 7,
+   "x": 49,
+   "y": 59,
+   "width": 103,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     96,
+     128,
+     112
+    ],
+    [
+     176,
+     216,
+     256,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "1377a96bd8",
+   "english": "HP:",
+   "object": 8,
+   "x": 310,
+   "y": 38,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     48,
+     136,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 8,
+   "x": 358,
+   "y": 39,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "696b985a71",
+   "english": "SP:",
+   "object": 8,
+   "x": 310,
+   "y": 58,
+   "width": 23,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     64,
+     136,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 8,
+   "x": 350,
+   "y": 59,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "da5de21d5d",
+   "english": "~EXP LEFT",
+   "object": 8,
+   "x": 380,
+   "y": 99,
+   "width": 32,
+   "height": 7,
+   "texture": [
+    [
+     160,
+     88,
+     192,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "c7df836b06",
+   "english": "Shot",
+   "object": 8,
+   "x": 256,
+   "y": 115,
+   "width": 34,
+   "height": 13,
+   "texture": [
+    [
+     128,
+     128,
+     168,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "646fe23645",
+   "english": "Footwork",
+   "object": 8,
+   "x": 256,
+   "y": 137,
+   "width": 49,
+   "height": 13,
+   "texture": [
+    [
+     128,
+     150,
+     184,
+     166
+    ]
+   ]
+  },
+  {
+   "id": "23366e6196",
+   "english": "Defense",
+   "object": 8,
+   "x": 256,
+   "y": 157,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     170,
+     192,
+     186
+    ]
+   ]
+  },
+  {
+   "id": "5ce2610039",
+   "english": "Jump",
+   "object": 8,
+   "x": 256,
+   "y": 179,
+   "width": 61,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     192,
+     192,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "3d4832beb2",
+   "english": "Stamina",
+   "object": 8,
+   "x": 256,
+   "y": 203,
+   "width": 43,
+   "height": 13,
+   "texture": [
+    [
+     128,
+     216,
+     176,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "988adb213c",
+   "english": "Use this character?",
+   "object": 9,
+   "x": 188,
+   "y": 99,
+   "width": 104,
+   "height": 15,
+   "texture": [
+    [
+     96,
+     96,
+     128,
+     112
+    ],
+    [
+     9,
+     208,
+     33,
+     224
+    ],
+    [
+     57,
+     208,
+     121,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "01b4d678e2",
+   "english": "Yes",
+   "object": 9,
+   "x": 207,
+   "y": 134,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     48,
+     184,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "fb1ae8f234",
+   "english": "No",
+   "object": 9,
+   "x": 247,
+   "y": 134,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     64,
+     192,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "807c10969f",
+   "english": "Load team data?",
+   "object": 10,
+   "x": 177,
+   "y": 99,
+   "width": 127,
+   "height": 15,
+   "texture": [
+    [
+     155,
+     232,
+     203,
+     248
+    ],
+    [
+     112,
+     112,
+     200,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "01b4d678e2",
+   "english": "Yes",
+   "object": 10,
+   "x": 207,
+   "y": 134,
+   "width": 17,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     48,
+     184,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "fb1ae8f234",
+   "english": "No",
+   "object": 10,
+   "x": 247,
+   "y": 134,
+   "width": 26,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     64,
+     192,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "064b8e8e72",
+   "english": "Team Select",
+   "object": 11,
+   "x": 26,
+   "y": 16,
+   "width": 59,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     80,
+     160,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "08910d2a36",
+   "english": "Choose a team",
+   "object": 11,
+   "x": 49,
+   "y": 59,
+   "width": 101,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     216,
+     256,
+     232
+    ],
+    [
+     96,
+     80,
+     120,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "977127201c",
+   "english": "Load Team",
+   "object": 11,
+   "x": 330,
+   "y": 249,
+   "width": 82,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     112,
+     200,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "064b8e8e72",
+   "english": "Team Select",
+   "object": 12,
+   "x": 26,
+   "y": 16,
+   "width": 59,
+   "height": 13,
+   "texture": [
+    [
+     96,
+     80,
+     160,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "ff61f88f92",
+   "english": "Choose the team",
+   "object": 12,
+   "x": 66,
+   "y": 52,
+   "width": 68,
+   "height": 14,
+   "texture": [
+    [
+     192,
+     192,
+     256,
+     208
+    ],
+    [
+     176,
+     216,
+     184,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "a5c9d20ec8",
+   "english": "to play against",
+   "object": 12,
+   "x": 67,
+   "y": 67,
+   "width": 67,
+   "height": 15,
+   "texture": [
+    [
+     184,
+     216,
+     256,
+     232
+    ]
+   ]
+  },
+  {
+   "id": "977127201c",
+   "english": "Load Team",
+   "object": 12,
+   "x": 330,
+   "y": 249,
+   "width": 82,
+   "height": 15,
+   "texture": [
+    [
+     112,
+     112,
+     200,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 275,
+   "y": 24,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 315,
+   "y": 25,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 275,
+   "y": 40,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 307,
+   "y": 41,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 299,
+   "y": 84,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 339,
+   "y": 85,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 299,
+   "y": 100,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 331,
+   "y": 101,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 323,
+   "y": 144,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 363,
+   "y": 145,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 323,
+   "y": 160,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 355,
+   "y": 161,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 347,
+   "y": 205,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 387,
+   "y": 206,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 13,
+   "x": 347,
+   "y": 221,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 13,
+   "x": 379,
+   "y": 222,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 275,
+   "y": 24,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 315,
+   "y": 25,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 275,
+   "y": 40,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     122,
+     48,
+     130,
+     64
+    ],
+    [
+     130,
+     48,
+     138,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 307,
+   "y": 41,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 299,
+   "y": 84,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 339,
+   "y": 85,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 299,
+   "y": 100,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     122,
+     48,
+     130,
+     64
+    ],
+    [
+     130,
+     48,
+     138,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 331,
+   "y": 101,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 323,
+   "y": 144,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 363,
+   "y": 145,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 323,
+   "y": 160,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     122,
+     48,
+     130,
+     64
+    ],
+    [
+     130,
+     48,
+     138,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 355,
+   "y": 161,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 347,
+   "y": 205,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     130,
+     48,
+     138,
+     64
+    ],
+    [
+     122,
+     48,
+     130,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 387,
+   "y": 206,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "a8a647a771",
+   "english": "P:",
+   "object": 14,
+   "x": 347,
+   "y": 221,
+   "width": 14,
+   "height": 15,
+   "texture": [
+    [
+     122,
+     48,
+     130,
+     64
+    ],
+    [
+     130,
+     48,
+     138,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "be878bfae6",
+   "english": "/",
+   "object": 14,
+   "x": 379,
+   "y": 222,
+   "width": 8,
+   "height": 14,
+   "texture": [
+    [
+     144,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "6721410026",
+   "english": "No team data",
+   "object": 15,
+   "x": 189,
+   "y": 98,
+   "width": 102,
+   "height": 15,
+   "texture": [
+    [
+     40,
+     144,
+     96,
+     160
+    ],
+    [
+     112,
+     112,
+     160,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "3b991913ad",
+   "english": "(Only Super Battle League data works)",
+   "object": 15,
+   "x": 122,
+   "y": 125,
+   "width": 236,
+   "height": 17,
+   "texture": [
+    [
+     40,
+     160,
+     80,
+     176
+    ],
+    [
+     136,
+     112,
+     160,
+     128
+    ],
+    [
+     40,
+     160,
+     48,
+     176
+    ],
+    [
+     40,
+     192,
+     128,
+     208
+    ],
+    [
+     48,
+     176,
+     96,
+     192
+    ],
+    [
+     170,
+     112,
+     194,
+     128
+    ],
+    [
+     48,
+     176,
+     40,
+     192
+    ],
+    [
+     40,
+     176,
+     48,
+     192
+    ]
+   ]
+  }
+ ]
+}

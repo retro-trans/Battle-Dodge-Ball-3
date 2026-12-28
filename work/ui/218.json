@@ -1,0 +1,677 @@
+{
+ "member": "218",
+ "screen": "staff roll 3",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "bde843a5db",
+   "english": "NAMCO BANDAI Games Inc.",
+   "object": 0,
+   "x": 164,
+   "y": 160,
+   "width": 152,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     0,
+     64,
+     16
+    ],
+    [
+     0,
+     16,
+     88,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "249a6758cc",
+   "english": "Staff",
+   "object": 0,
+   "x": 224,
+   "y": 179,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     32,
+     32,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "b7beb2ea7e",
+   "english": "QA",
+   "object": 1,
+   "x": 232,
+   "y": 117,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     48,
+     16,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "5c7a6dd305",
+   "english": "Ryo Sakamoto",
+   "object": 1,
+   "x": 168,
+   "y": 135,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     64,
+     64,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "5e03da98ac",
+   "english": "Ryuta Sano",
+   "object": 1,
+   "x": 256,
+   "y": 136,
+   "width": 56,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     80,
+     56,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "3a3c314b45",
+   "english": "Promotion",
+   "object": 1,
+   "x": 212,
+   "y": 168,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     96,
+     56,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "9a4aa5bfd1",
+   "english": "Kazunori Goka",
+   "object": 1,
+   "x": 172,
+   "y": 185,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     112,
+     56,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "77c028622b",
+   "english": "Taiki Yasuko",
+   "object": 1,
+   "x": 254,
+   "y": 186,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     160,
+     56,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "ec337da372",
+   "english": "Chikae Kimura",
+   "object": 1,
+   "x": 172,
+   "y": 203,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     128,
+     56,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "b086dc8501",
+   "english": "Tomoko Takehara",
+   "object": 1,
+   "x": 250,
+   "y": 203,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     176,
+     64,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "4109eb6d2e",
+   "english": "Shota Tsujimoto",
+   "object": 1,
+   "x": 164,
+   "y": 219,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     144,
+     72,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "c2b414a778",
+   "english": "Hotaka Suto",
+   "object": 1,
+   "x": 254,
+   "y": 220,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     192,
+     56,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "38f13978e5",
+   "english": "Sales",
+   "object": 2,
+   "x": 224,
+   "y": 110,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     208,
+     32,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "c12c821c2d",
+   "english": "Kazuhiro Takabayashi",
+   "object": 2,
+   "x": 160,
+   "y": 125,
+   "width": 80,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     224,
+     80,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "3e5e560b2c",
+   "english": "Hiroshi Saeki",
+   "object": 2,
+   "x": 256,
+   "y": 126,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     16,
+     152,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "bfbaf368e2",
+   "english": "Naoki Kumada",
+   "object": 2,
+   "x": 172,
+   "y": 142,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     240,
+     56,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "4d8d4022a4",
+   "english": "Hideyuki Yamazaki",
+   "object": 2,
+   "x": 248,
+   "y": 142,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     32,
+     152,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "6266e81525",
+   "english": "Daio Ito",
+   "object": 2,
+   "x": 256,
+   "y": 159,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     88,
+     48,
+     144,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "baa7905e26",
+   "english": "Keisuke Sakata",
+   "object": 2,
+   "x": 168,
+   "y": 160,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     72,
+     0,
+     136,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "69286d4fcc",
+   "english": "Media",
+   "object": 2,
+   "x": 224,
+   "y": 193,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     40,
+     32,
+     72,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "4bd0d35268",
+   "english": "Kuninori Yoshizaki",
+   "object": 2,
+   "x": 163,
+   "y": 210,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     64,
+     160,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "3ac9d89426",
+   "english": "Masakazu Yoshiba",
+   "object": 2,
+   "x": 252,
+   "y": 210,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     80,
+     144,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "5ec4700f23",
+   "english": "Utaka Ochiai",
+   "object": 2,
+   "x": 208,
+   "y": 228,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     96,
+     144,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "f41cd5defb",
+   "english": "Special Thanks",
+   "object": 3,
+   "x": 204,
+   "y": 134,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     112,
+     152,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "e592135cac",
+   "english": "Momoko Suzuki",
+   "object": 3,
+   "x": 162,
+   "y": 151,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     128,
+     136,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "f0993848f3",
+   "english": "Yohei Kikuchi",
+   "object": 3,
+   "x": 254,
+   "y": 152,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     144,
+     144,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "4bbb345d67",
+   "english": "Product Manager",
+   "object": 3,
+   "x": 197,
+   "y": 185,
+   "width": 87,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     160,
+     168,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "911879a8d4",
+   "english": "Kazutoshi Yanagida",
+   "object": 3,
+   "x": 156,
+   "y": 202,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     176,
+     152,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "5a129f34ef",
+   "english": "Yoshihisa Kanesaka",
+   "object": 3,
+   "x": 252,
+   "y": 203,
+   "width": 72,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     192,
+     152,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "8c5a803e58",
+   "english": "Assistant Producer",
+   "object": 4,
+   "x": 188,
+   "y": 134,
+   "width": 103,
+   "height": 15,
+   "texture": [
+    [
+     72,
+     208,
+     120,
+     224
+    ],
+    [
+     120,
+     208,
+     176,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "f4a07f3d94",
+   "english": "Satoshi Otsuka",
+   "object": 4,
+   "x": 156,
+   "y": 152,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     88,
+     224,
+     152,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "11a569e15e",
+   "english": "Kensuke Tsukanaka",
+   "object": 4,
+   "x": 252,
+   "y": 152,
+   "width": 72,
+   "height": 14,
+   "texture": [
+    [
+     88,
+     240,
+     160,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "df5254f781",
+   "english": "Producer",
+   "object": 4,
+   "x": 212,
+   "y": 185,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     120,
+     208,
+     176,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "789b59a639",
+   "english": "Hiroshi Kosuge",
+   "object": 4,
+   "x": 212,
+   "y": 202,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     160,
+     0,
+     216,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "eaa1d55798",
+   "english": "Executive Producer",
+   "object": 5,
+   "x": 184,
+   "y": 160,
+   "width": 111,
+   "height": 15,
+   "texture": [
+    [
+     160,
+     16,
+     216,
+     32
+    ],
+    [
+     120,
+     208,
+     176,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "4526c7f612",
+   "english": "Makoto Asanuma",
+   "object": 5,
+   "x": 208,
+   "y": 179,
+   "width": 63,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     32,
+     224,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "d9fb96ab5d",
+   "english": "Produced by",
+   "object": 6,
+   "x": 196,
+   "y": 160,
+   "width": 88,
+   "height": 15,
+   "texture": [
+    [
+     160,
+     48,
+     248,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "bde843a5db",
+   "english": "NAMCO BANDAI Games Inc.",
+   "object": 6,
+   "x": 164,
+   "y": 177,
+   "width": 152,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     0,
+     64,
+     16
+    ],
+    [
+     0,
+     16,
+     88,
+     32
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,865 @@
+{
+ "member": "217",
+ "screen": "staff roll 2",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "dcb972eea5",
+   "english": "Supervision",
+   "object": 0,
+   "x": 220,
+   "y": 135,
+   "width": 40,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     0,
+     40,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "70222d881f",
+   "english": "SUNRISE INC.",
+   "object": 0,
+   "x": 188,
+   "y": 151,
+   "width": 104,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     104,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "d4790378ee",
+   "english": "Yasuomi Shimizu",
+   "object": 0,
+   "x": 252,
+   "y": 185,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     48,
+     64,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "f0e6944067",
+   "english": "Akihiro Morita",
+   "object": 0,
+   "x": 164,
+   "y": 186,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     32,
+     64,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "f96e4f8511",
+   "english": "Yoshihide Yamamoto",
+   "object": 0,
+   "x": 204,
+   "y": 202,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     64,
+     72,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "dcb972eea5",
+   "english": "Supervision",
+   "object": 1,
+   "x": 220,
+   "y": 144,
+   "width": 40,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     0,
+     40,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "57ed89fbb3",
+   "english": "TSUBURAYA PRODUCTIONS",
+   "object": 1,
+   "x": 164,
+   "y": 160,
+   "width": 152,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ],
+    [
+     0,
+     80,
+     88,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "e62174ac91",
+   "english": "Misato Taguchi",
+   "object": 1,
+   "x": 260,
+   "y": 194,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     112,
+     56,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "176fa34bae",
+   "english": "Yohei Konishi",
+   "object": 1,
+   "x": 164,
+   "y": 196,
+   "width": 64,
+   "height": 13,
+   "texture": [
+    [
+     0,
+     96,
+     64,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "dcb972eea5",
+   "english": "Supervision",
+   "object": 2,
+   "x": 220,
+   "y": 135,
+   "width": 40,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     0,
+     40,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "843a90a378",
+   "english": "TOEI COMPANY, LTD.",
+   "object": 2,
+   "x": 192,
+   "y": 151,
+   "width": 95,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ],
+    [
+     0,
+     128,
+     32,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "2dc195a82c",
+   "english": "Mie Sugiura",
+   "object": 2,
+   "x": 171,
+   "y": 185,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     144,
+     56,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "69cb4983df",
+   "english": "Daisuke Ishii",
+   "object": 2,
+   "x": 243,
+   "y": 185,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     160,
+     64,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "58b652eec9",
+   "english": "Ryosuke Kino",
+   "object": 2,
+   "x": 207,
+   "y": 203,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     0,
+     176,
+     64,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "2dc074c038",
+   "english": "Design Work",
+   "object": 3,
+   "x": 212,
+   "y": 109,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     192,
+     56,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "d86dde3c0e",
+   "english": "Layup Co., Ltd.",
+   "object": 3,
+   "x": 188,
+   "y": 126,
+   "width": 104,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ],
+    [
+     0,
+     208,
+     40,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "6c60733694",
+   "english": "Ichiko Kageyama",
+   "object": 3,
+   "x": 166,
+   "y": 160,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     224,
+     32,
+     240
+    ],
+    [
+     40,
+     224,
+     64,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "a9881c567a",
+   "english": "Kenji Nakamura",
+   "object": 3,
+   "x": 251,
+   "y": 160,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     48,
+     0,
+     112,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "0b5dd0f279",
+   "english": "Chie Higano",
+   "object": 3,
+   "x": 170,
+   "y": 177,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     240,
+     48,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "ca1e5f4eaa",
+   "english": "Hitomi Kimura",
+   "object": 3,
+   "x": 256,
+   "y": 178,
+   "width": 56,
+   "height": 14,
+   "texture": [
+    [
+     112,
+     0,
+     168,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "9b71d92b7c",
+   "english": "Art Presto Co., Ltd.",
+   "object": 3,
+   "x": 180,
+   "y": 211,
+   "width": 119,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ],
+    [
+     112,
+     16,
+     168,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "bdab9ce717",
+   "english": "Yui Haraguchi",
+   "object": 3,
+   "x": 260,
+   "y": 228,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     72,
+     48,
+     128,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "f66359a64f",
+   "english": "Takao Oshima",
+   "object": 3,
+   "x": 164,
+   "y": 229,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     72,
+     32,
+     136,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "0868fe2644",
+   "english": "Cooperation",
+   "object": 4,
+   "x": 217,
+   "y": 135,
+   "width": 47,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     64,
+     128,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "bea0dd9f3f",
+   "english": "-",
+   "object": 4,
+   "x": 189,
+   "y": 151,
+   "width": 63,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "c674b1e11d",
+   "english": "SOTSU CO., LTD.",
+   "object": 4,
+   "x": 260,
+   "y": 152,
+   "width": 32,
+   "height": 14,
+   "texture": [
+    [
+     96,
+     80,
+     128,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "17e91994f8",
+   "english": "Yuji Nasu",
+   "object": 4,
+   "x": 185,
+   "y": 185,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     72,
+     96,
+     120,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "2dfe8fdec0",
+   "english": "Watsu Tamura",
+   "object": 4,
+   "x": 249,
+   "y": 186,
+   "width": 48,
+   "height": 14,
+   "texture": [
+    [
+     72,
+     112,
+     120,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "dc68176551",
+   "english": "Koji Terada",
+   "object": 4,
+   "x": 213,
+   "y": 202,
+   "width": 55,
+   "height": 15,
+   "texture": [
+    [
+     72,
+     128,
+     128,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "0868fe2644",
+   "english": "Cooperation",
+   "object": 5,
+   "x": 216,
+   "y": 135,
+   "width": 47,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     64,
+     128,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "482b481f85",
+   "english": "ASATSU-DK INC.",
+   "object": 5,
+   "x": 168,
+   "y": 151,
+   "width": 144,
+   "height": 15,
+   "texture": [
+    [
+     0,
+     16,
+     64,
+     32
+    ],
+    [
+     72,
+     144,
+     152,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "7f50dd15dd",
+   "english": "Mamoru Maeda",
+   "object": 5,
+   "x": 172,
+   "y": 185,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     72,
+     160,
+     128,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "6a9727e8de",
+   "english": "Kenichi Sasano",
+   "object": 5,
+   "x": 244,
+   "y": 187,
+   "width": 64,
+   "height": 13,
+   "texture": [
+    [
+     72,
+     176,
+     136,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "23d5c5fcbe",
+   "english": "Yuichiro Toma",
+   "object": 5,
+   "x": 204,
+   "y": 204,
+   "width": 72,
+   "height": 13,
+   "texture": [
+    [
+     72,
+     192,
+     144,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "0868fe2644",
+   "english": "Cooperation",
+   "object": 6,
+   "x": 216,
+   "y": 144,
+   "width": 47,
+   "height": 14,
+   "texture": [
+    [
+     80,
+     64,
+     128,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "87a9024b0b",
+   "english": "Cresco Motion Design",
+   "object": 6,
+   "x": 184,
+   "y": 160,
+   "width": 112,
+   "height": 15,
+   "texture": [
+    [
+     64,
+     208,
+     176,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "b142fcaed3",
+   "english": "Tsuyoshi Okumura",
+   "object": 6,
+   "x": 160,
+   "y": 195,
+   "width": 64,
+   "height": 14,
+   "texture": [
+    [
+     72,
+     224,
+     136,
+     240
+    ]
+   ]
+  },
+  {
+   "id": "7dd8797087",
+   "english": "Yoshiaki Taketomi",
+   "object": 6,
+   "x": 248,
+   "y": 195,
+   "width": 72,
+   "height": 14,
+   "texture": [
+    [
+     72,
+     240,
+     144,
+     256
+    ]
+   ]
+  },
+  {
+   "id": "c253b9bac1",
+   "english": "Debug",
+   "object": 7,
+   "x": 224,
+   "y": 112,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     0,
+     208,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "d9ea57d376",
+   "english": "B.B. STUDIO CO., LTD.",
+   "object": 7,
+   "x": 175,
+   "y": 129,
+   "width": 129,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     16,
+     240,
+     32
+    ],
+    [
+     0,
+     16,
+     64,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "521636017f",
+   "english": "Kazuyuki Kunita",
+   "object": 7,
+   "x": 144,
+   "y": 163,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     32,
+     208,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "e2b741e094",
+   "english": "Yosuke Iguchi",
+   "object": 7,
+   "x": 272,
+   "y": 163,
+   "width": 64,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     96,
+     208,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "729251b560",
+   "english": "Masanori Fujimoto",
+   "object": 7,
+   "x": 140,
+   "y": 188,
+   "width": 72,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     48,
+     216,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "73731bfcbf",
+   "english": "Koki Togashi",
+   "object": 7,
+   "x": 276,
+   "y": 188,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     112,
+     200,
+     128
+    ]
+   ]
+  },
+  {
+   "id": "c4b6989d3f",
+   "english": "Wataru Hashida",
+   "object": 7,
+   "x": 276,
+   "y": 213,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     128,
+     200,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "dffef6006b",
+   "english": "Yusuke Yamamoto",
+   "object": 7,
+   "x": 140,
+   "y": 215,
+   "width": 72,
+   "height": 13,
+   "texture": [
+    [
+     144,
+     64,
+     216,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "b56fcbf852",
+   "english": "Koji Hamada",
+   "object": 7,
+   "x": 148,
+   "y": 234,
+   "width": 56,
+   "height": 15,
+   "texture": [
+    [
+     144,
+     80,
+     200,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "9ec000083c",
+   "english": "Issei Yamashita",
+   "object": 7,
+   "x": 268,
+   "y": 236,
+   "width": 72,
+   "height": 13,
+   "texture": [
+    [
+     160,
+     144,
+     232,
+     160
+    ]
+   ]
+  }
+ ]
+}

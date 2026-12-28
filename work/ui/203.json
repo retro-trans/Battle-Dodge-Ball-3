@@ -1,0 +1,721 @@
+{
+ "member": "203",
+ "screen": "character names, party",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "90f222da01",
+   "english": "Freedom",
+   "object": 0,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     16,
+     56,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "a26c3882a6",
+   "english": "Justice",
+   "object": 1,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     32,
+     64,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "c24947e489",
+   "english": "Destiny",
+   "object": 2,
+   "x": 0,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     48,
+     64,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "e956ae324f",
+   "english": "God",
+   "object": 3,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     64,
+     40,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "5084873e49",
+   "english": "Wing Zero",
+   "object": 4,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     80,
+     64,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "4de40b045a",
+   "english": "Turn A",
+   "object": 5,
+   "x": 0,
+   "y": 2,
+   "width": 39,
+   "height": 13,
+   "texture": [
+    [
+     16,
+     96,
+     56,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "9218310ad2",
+   "english": "Zero",
+   "object": 6,
+   "x": 0,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     16,
+     96,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "6de5ed9a97",
+   "english": "Leo",
+   "object": 7,
+   "x": 0,
+   "y": 2,
+   "width": 16,
+   "height": 13,
+   "texture": [
+    [
+     80,
+     32,
+     96,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "40642ba48c",
+   "english": "Mebius",
+   "object": 8,
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     48,
+     112,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "5925f7a7fe",
+   "english": "Tiga",
+   "object": 9,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     64,
+     104,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "84f0569437",
+   "english": "Gaia",
+   "object": 10,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     80,
+     104,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "a7fc4559bf",
+   "english": "Cosmos",
+   "object": 11,
+   "x": 0,
+   "y": 2,
+   "width": 32,
+   "height": 12,
+   "texture": [
+    [
+     80,
+     96,
+     112,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "ceb3e9cd33",
+   "english": "OOO",
+   "object": 12,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     16,
+     152,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "209a476619",
+   "english": "Double",
+   "object": 13,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     32,
+     152,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "7c39d0e7ae",
+   "english": "Den-O",
+   "object": 14,
+   "x": 0,
+   "y": 1,
+   "width": 24,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     48,
+     152,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "755600b3f3",
+   "english": "Decade",
+   "object": 15,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     64,
+     168,
+     80
+    ]
+   ]
+  },
+  {
+   "id": "163c9805a7",
+   "english": "Diend",
+   "object": 16,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     80,
+     168,
+     96
+    ]
+   ]
+  },
+  {
+   "id": "a29d6b2a83",
+   "english": "Kuuga",
+   "object": 17,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     96,
+     152,
+     112
+    ]
+   ]
+  },
+  {
+   "id": "2026ea4767",
+   "english": "Birth",
+   "object": 18,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     16,
+     200,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "e360e8c9e5",
+   "english": "Accel",
+   "object": 19,
+   "x": 0,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     176,
+     32,
+     208,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "cec27e2066",
+   "english": "Zeronos",
+   "object": 20,
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     48,
+     208,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "34c3bc21fd",
+   "english": "Freedom",
+   "object": 21,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     128,
+     56,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "2807339acd",
+   "english": "Justice",
+   "object": 22,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     144,
+     64,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "2fd5288da8",
+   "english": "Destiny",
+   "object": 23,
+   "x": 0,
+   "y": 0,
+   "width": 47,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     160,
+     64,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "f82ba36ff2",
+   "english": "God",
+   "object": 24,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     176,
+     40,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "985270050b",
+   "english": "Wing Zero",
+   "object": 25,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 15,
+   "texture": [
+    [
+     16,
+     192,
+     64,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "f61391259b",
+   "english": "Turn A",
+   "object": 26,
+   "x": 0,
+   "y": 2,
+   "width": 39,
+   "height": 13,
+   "texture": [
+    [
+     16,
+     208,
+     56,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "3f6d5f3465",
+   "english": "Zero",
+   "object": 27,
+   "x": 0,
+   "y": 0,
+   "width": 16,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     128,
+     96,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "95ad4b8fcf",
+   "english": "Leo",
+   "object": 28,
+   "x": 0,
+   "y": 2,
+   "width": 16,
+   "height": 13,
+   "texture": [
+    [
+     80,
+     144,
+     96,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "c0e17a11c9",
+   "english": "Mebius",
+   "object": 29,
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     160,
+     112,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "0cd1a051f5",
+   "english": "Tiga",
+   "object": 30,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     176,
+     104,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "d42c7ff06c",
+   "english": "Gaia",
+   "object": 31,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     80,
+     192,
+     104,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "a4876e5a8f",
+   "english": "Cosmos",
+   "object": 32,
+   "x": 0,
+   "y": 2,
+   "width": 32,
+   "height": 12,
+   "texture": [
+    [
+     80,
+     208,
+     112,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "fa525aa36f",
+   "english": "OOO",
+   "object": 33,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     128,
+     152,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "7b5694bc38",
+   "english": "Double",
+   "object": 34,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     144,
+     152,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "e23cedb819",
+   "english": "Den-O",
+   "object": 35,
+   "x": 0,
+   "y": 1,
+   "width": 24,
+   "height": 14,
+   "texture": [
+    [
+     128,
+     160,
+     152,
+     176
+    ]
+   ]
+  },
+  {
+   "id": "e4aad4ffd6",
+   "english": "Decade",
+   "object": 36,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     176,
+     168,
+     192
+    ]
+   ]
+  },
+  {
+   "id": "bb8dafa764",
+   "english": "Diend",
+   "object": 37,
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     192,
+     168,
+     208
+    ]
+   ]
+  },
+  {
+   "id": "174f9f6c8b",
+   "english": "Kuuga",
+   "object": 38,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     128,
+     208,
+     152,
+     224
+    ]
+   ]
+  },
+  {
+   "id": "107999dcfe",
+   "english": "Birth",
+   "object": 39,
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     128,
+     200,
+     144
+    ]
+   ]
+  },
+  {
+   "id": "91051b3b81",
+   "english": "Accel",
+   "object": 40,
+   "x": 0,
+   "y": 2,
+   "width": 32,
+   "height": 13,
+   "texture": [
+    [
+     176,
+     144,
+     208,
+     160
+    ]
+   ]
+  },
+  {
+   "id": "3abb7b3efd",
+   "english": "Zeronos",
+   "object": 41,
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 15,
+   "texture": [
+    [
+     176,
+     160,
+     208,
+     176
+    ]
+   ]
+  }
+ ]
+}

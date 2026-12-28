@@ -1,0 +1,116 @@
+{
+ "member": "695",
+ "screen": "planet name signs",
+ "space": "x, y as drawn by the object (480x272 screen); texture: u0 v0 u1 v1 of the ORIGINAL texture",
+ "labels": [
+  {
+   "id": "8cccadd795",
+   "english": "Planet Profagrest",
+   "object": 300,
+   "x": 187,
+   "y": 186,
+   "width": 102,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     0,
+     112,
+     16
+    ]
+   ]
+  },
+  {
+   "id": "17e1ac8d47",
+   "english": "Planet Seneilkand",
+   "object": 301,
+   "x": 192,
+   "y": 186,
+   "width": 92,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     0,
+     40,
+     16
+    ],
+    [
+     8,
+     16,
+     72,
+     32
+    ]
+   ]
+  },
+  {
+   "id": "a626308ae4",
+   "english": "Planet Insalud",
+   "object": 302,
+   "x": 199,
+   "y": 186,
+   "width": 78,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     0,
+     40,
+     16
+    ],
+    [
+     8,
+     32,
+     56,
+     48
+    ]
+   ]
+  },
+  {
+   "id": "175c5f7293",
+   "english": "Planet Telpfon",
+   "object": 303,
+   "x": 199,
+   "y": 186,
+   "width": 78,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     0,
+     40,
+     16
+    ],
+    [
+     8,
+     48,
+     56,
+     64
+    ]
+   ]
+  },
+  {
+   "id": "746dbb7d31",
+   "english": "Planet Isfabua",
+   "object": 304,
+   "x": 199,
+   "y": 186,
+   "width": 78,
+   "height": 15,
+   "texture": [
+    [
+     8,
+     0,
+     40,
+     16
+    ],
+    [
+     8,
+     64,
+     56,
+     80
+    ]
+   ]
+  }
+ ]
+}
