@@ -14,8 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.2.2 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases) page. Until then you can [build it](#translate-it) from your own disc.
+The latest release is **[v0.2.2](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/tag/v0.2.2)**, the first public one.
 
 Version 0.2.2 covers:
 
@@ -27,23 +26,23 @@ Version 0.2.2 covers:
 
 ### Apply
 
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select your
+Japanese ISO and choose **Latest**. It checks the image, downloads the patch and writes a new ISO.
+
+To patch by hand, use Delta Patcher or xdelta3 with the file below.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Japanese disc (ULJS-00468) | Decompressed `.iso` | `Battle Dodge Ball 3 (EN v0.2.2).xdelta` (not published yet) |
+| PSP | Japanese disc (ULJS-00468) | Original `.iso` | [Battle-Dodge-Ball-3-English-v0.2.2.xdelta](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.2.2/Battle-Dodge-Ball-3-English-v0.2.2.xdelta) |
 
-Your `.iso` must match these values. A CSO or CHD has to be converted to ISO first.
+    xdelta3 -d -s "Battle Dodgeball 3 (Japan) [PSP].iso" Battle-Dodge-Ball-3-English-v0.2.2.xdelta "Battle Dodge Ball 3 (EN v0.2.2).iso"
 
-| | |
-| --- | --- |
-| Size | 901,447,680 bytes |
-| SHA-1 | `4bccac1d1cb4a2d67d41380183f45a97452ba2b1` |
-| MD5 | `bb343bb527b165d0edeb7f7447164592` |
+Both images are 901,447,680 bytes. A CSO or CHD has to be converted to ISO first.
 
-Use Delta Patcher, or xdelta3 on the command line:
-
-    xdelta3 -d -s "Battle Dodgeball 3 (Japan) [PSP].iso" "Battle Dodge Ball 3 (EN v0.2.2).xdelta" "Battle Dodge Ball 3 (EN v0.2.2).iso"
-
-The result must have the SHA-1 `1748bedb8ffef6e9abc57ed7ed997a1e3686daad`.
+| ISO | SHA-1 | SHA-256 |
+| --- | --- | --- |
+| Japanese | `4bccac1d1cb4a2d67d41380183f45a97452ba2b1` | `39a8c5151513bb8d9a81d804847eac097fecbe5df0cb8fa999cc76758b273068` |
+| English v0.2.2 | `1748bedb8ffef6e9abc57ed7ed997a1e3686daad` | `8a41fc89160ddf57a2eb61c907a7647f41930795b91f844308914505ccb6b2f7` |
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Normal saves work
 both ways between the Japanese and the English game.
