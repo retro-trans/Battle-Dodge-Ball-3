@@ -8,9 +8,9 @@ Run everything from the project root. Needs Python 3 with numpy, Pillow, keyston
 | --- | --- |
 | 1. Unpack your own disc image | `python tools/setup.py "Battle Dodgeball 3 (Japan) [PSP].iso"` (it says how to get the decrypted program) |
 | 2. Check the texts | `python tools/script.py check` |
-| 3. Build | `python tools/build.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.2.2).iso"` |
+| 3. Build | `python tools/build.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.8.0).iso"` |
 | 4. Verify | `python tools/verify.py SOURCE.iso BUILT.iso docs/verify_report.json` |
-| 5. Patch, tested on a clean image | `python tools/package.py 0.2.2` (`XDELTA3_EXE` = path of xdelta3) |
+| 5. Patch, tested on a clean image | `python tools/package.py 0.8.0` (`XDELTA3_EXE` = path of xdelta3) |
 | Before a commit | `python tools/strip_jp.py` |
 | Coverage table | `python tools/coverage.py` |
 

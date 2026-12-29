@@ -1,6 +1,6 @@
-# Playtest, v0.2.2
+# Playtest, v0.8.0
 
-v0.2.2 only redraws the ":" after HP and SP on the VS screen and the trade cards. Seen on that image: cold boot, league load, VS, one match
+v0.8.0 is the same image as the local build 0.2.2, which only redraws the ":" after HP and SP on the VS screen and the trade cards. Seen on that image: cold boot, league load, VS, one match
 (won with the match aid) and the trade screens. Everything below was seen on v0.2.1 or the builds before it.
 
 PPSSPP, headless, volume off. Three story matches on planet 1 were won with the buttons only. For the rest, testing aids were used:

@@ -14,9 +14,9 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-The latest release is **[v0.2.2](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/tag/v0.2.2)**, the first public one.
+The latest release is **[v0.8.0](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/tag/v0.8.0)**, the first public one.
 
-Version 0.2.2 covers:
+Version 0.8.0 covers:
 
 - The story mode, True Dodgeball King Legend, from the opening to the staff roll.
 - Super Battle League and Training.
@@ -33,16 +33,16 @@ To patch by hand, use Delta Patcher or xdelta3 with the file below.
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PSP | Japanese disc (ULJS-00468) | Original `.iso` | [Battle-Dodge-Ball-3-English-v0.2.2.xdelta](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.2.2/Battle-Dodge-Ball-3-English-v0.2.2.xdelta) |
+| PSP | Japanese disc (ULJS-00468) | Original `.iso` | [Battle-Dodge-Ball-3-English-v0.8.0.xdelta](https://github.com/retro-trans/Battle-Dodge-Ball-3/releases/download/v0.8.0/Battle-Dodge-Ball-3-English-v0.8.0.xdelta) |
 
-    xdelta3 -d -s "Battle Dodgeball 3 (Japan) [PSP].iso" Battle-Dodge-Ball-3-English-v0.2.2.xdelta "Battle Dodge Ball 3 (EN v0.2.2).iso"
+    xdelta3 -d -s "Battle Dodgeball 3 (Japan) [PSP].iso" Battle-Dodge-Ball-3-English-v0.8.0.xdelta "Battle Dodge Ball 3 (EN v0.8.0).iso"
 
 Both images are 901,447,680 bytes. A CSO or CHD has to be converted to ISO first.
 
 | ISO | SHA-1 | SHA-256 |
 | --- | --- | --- |
 | Japanese | `4bccac1d1cb4a2d67d41380183f45a97452ba2b1` | `39a8c5151513bb8d9a81d804847eac097fecbe5df0cb8fa999cc76758b273068` |
-| English v0.2.2 | `1748bedb8ffef6e9abc57ed7ed997a1e3686daad` | `8a41fc89160ddf57a2eb61c907a7647f41930795b91f844308914505ccb6b2f7` |
+| English v0.8.0 | `1748bedb8ffef6e9abc57ed7ed997a1e3686daad` | `8a41fc89160ddf57a2eb61c907a7647f41930795b91f844308914505ccb6b2f7` |
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Normal saves work
 both ways between the Japanese and the English game.
@@ -63,11 +63,11 @@ python tools/setup.py "Battle Dodgeball 3 (Japan) [PSP].iso"     # unpack; it ex
 #   ... edit the text ...
 python tools/script.py check                                     # codes, letters, line widths, line counts
 mkdir -p work/output
-python tools/build.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.2.2).iso"
-python tools/verify.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.2.2).iso"
+python tools/build.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.8.0).iso"
+python tools/verify.py "Battle Dodgeball 3 (Japan) [PSP].iso" "work/output/Battle Dodge Ball 3 (EN v0.8.0).iso"
 ```
 
-Without any changes this rebuilds the exact 0.2.2 image above.
+Without any changes this rebuilds the exact 0.8.0 image above.
 
 ## What is here
 

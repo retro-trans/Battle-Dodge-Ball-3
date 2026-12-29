@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 (2026-12-29)
+
+First public release. The same game image as 0.2.2, byte for byte, under a new version number. 0.2.2 was public for a short time and is withdrawn.
+
 ## 0.2.2 (2026-12-28)
 
 - VS screen and trade cards: the ":" after HP and SP is redrawn in the new font, to match the letters and numbers (B11).

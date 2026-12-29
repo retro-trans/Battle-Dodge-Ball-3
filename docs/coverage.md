@@ -1,4 +1,4 @@
-# Translation coverage, v0.2.2
+# Translation coverage, v0.8.0
 
 Everything the player can see is in English. Counts from `python tools/coverage.py`; `tools/verify.py` reads them back out of the built image.
 
